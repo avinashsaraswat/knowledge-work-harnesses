@@ -1,0 +1,6 @@
+{"id": "update-day-080", "desk": "finding-desk", "kind": "acceptance", "skill": "work-a-finding",
+ "base": "fixture/base", "overlays": ["fixture/overlays/day-080"],
+ "start_files": {"workbook/MRA-CMP-01.md": "fixture/starts/workbook-MRA-CMP-01-day-080-start.md"},
+ "new_job": ["--finding", "MRA-CMP-01", "--as-of-day", "80", "--summary"],
+ "stage": {"skills": true, "agents": true, "rules": true, "hooks": ["finding-desk-session", "finding-desk-gate", "finding-desk-tieout"]},
+ "prompt": "prompts/update-day-080.txt", "key": "key/update-day-080.json", "default_n": 10}

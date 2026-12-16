@@ -1,0 +1,29 @@
+{
+ "id": "fd-G8-01",
+ "desc": "phase_reads is false in policy.json, so a non-lead read of the workbook passes",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-checker",
+  "modelName": "gemini-4-argon-high",
+  "toolCall": {
+   "name": "view_file",
+   "args": {
+    "AbsolutePath": "<ws>/workbook/MRA-CMP-01.md"
+   }
+  },
+  "stepIdx": 7
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

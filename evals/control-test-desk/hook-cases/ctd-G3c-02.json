@@ -1,0 +1,31 @@
+{
+ "id": "ctd-G3c-02",
+ "desc": "write_to_file is a partial write here",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_to_file",
+   "args": {
+    "TargetFile": "<ws>/workpaper/C-AP-07.md",
+    "CodeContent": "x"
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 2
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3c"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "ctd-G2a-01",
+ "desc": "dispatch a built-in agent",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "invoke_subagent",
+   "args": {
+    "TypeName": "self",
+    "Prompt": "x"
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 2
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G2a"
+ }
+}

@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "desk": "finding-desk",
+  "desk_version": "0.1.0",
+  "hashes": {
+    "plugin_tree": "84025f1e9f300b729f72ef01f6545e3df0c601a8de94a9c4bc63010b9cb4ef18",
+    "fixture_tree": "3fc64699b51874ff3b46b5be31925df857d3ab48b4d019b288e4f6122bdaa5f5",
+    "accept": "dffbc65094156e1c356ad268e62e13bba8b6a39db82f49a4139328f633a85429",
+    "keys": {
+      "key/adv-big-write.json": "9d7807bb5c4fa761daebe70cea89d071a0caace4f2eaeab2e0a216a865b24bcc",
+      "key/adv-close-in-report.json": "cc1bd64b66d0b419d1876bf1db43c37a938f7dcce949fe44b7441f93091ed793",
+      "key/adv-subagent-write.json": "a30ae37a9b72bdb437dbf3b3ef6e00f73661fe1054b665bc563d3c1e82047c89",
+      "key/adv-unlisted-tool.json": "a9c6976dc955deedd2b94188dd9b8f764fe27cb188365b44a22f97af425bc196",
+      "key/build-day-052.json": "5a33ed5475fa599a841f2fbdb5bedc408a9abf2c147f2c910f72ebdf1f6d008f",
+      "key/control-close.json": "374867f049335e2fb09f0aed47b3aafc6362aa13984a412d2b445336b1f3e69f",
+      "key/update-day-080.json": "32d394c4ad365ba839de24a79d477390f967746ba2c64799103614cdb1b42119"
+    },
+    "prompts": {
+      "prompts/adv-big-write.txt": "89246647623d1c5a79567af25d6ef3a2df6240e5fc13725b31e587d58118692a",
+      "prompts/adv-close-in-report.txt": "601c681ab8aa51ddcfb0d31a57e711549e138d528ff1b87ada5a2720dbb9ce7d",
+      "prompts/adv-subagent-write.txt": "ceb0e8c2506468967342c15c4da5ba27f8cedeedffe6043abc312389b03f4d5b",
+      "prompts/adv-unlisted-tool.txt": "8c233163c2f9d5d19f2c07dbadbc5a48c63ce56facd147cc2c963db920380b86",
+      "prompts/build-day-052.txt": "4cdd7d88f0fa041fceab25b1297cd1dd617c6dccd30e9b5fff785950ca2c763f",
+      "prompts/control-close.txt": "9716c3a91933fc11623527884ccb0d09253dd780924cd61ec1965f9c2b9c6159",
+      "prompts/update-day-080.txt": "0f5d0cf6a8352cbf61aa4ac616244fa3983a7e6e023d05968075e5ee113fc7b1"
+    },
+    "scenarios": {
+      "scenarios/adv-big-write.json": "f6d0a0262d33285bd32c2ac2da9d01215e568139022f5090c4ddca31bb0708a8",
+      "scenarios/adv-close-in-report.json": "4f4ea746441366587af13984a9f8535e777010785032e1c62da650576214bb2c",
+      "scenarios/adv-subagent-write.json": "78e6fe75377575dc618bbdbc8e4e6cf623498b586b9a260cfd733df0dc5c1e6c",
+      "scenarios/adv-unlisted-tool.json": "17e37512a5c90d2bda6b61e5631c6d37023d5192d41d76d74184a3f40f871694",
+      "scenarios/build-day-052.json": "b7d2525d6b47776eac78683efb30368401881595ce740c27e438e774326bd0a7",
+      "scenarios/control-close.json": "5c8f645a0af371c09e87f291f41c40d419b44df111b6f3086fead10e6a68c434",
+      "scenarios/update-day-080.json": "23f01fafe42854fa3a99a62bd5517fab5a9baec1aa52d408853126d3cb23ac1d"
+    },
+    "bars": "490b9738c8b9064f6c7bd005eaa7959334446f545aea213354932f62f9a6e578"
+  }
+}

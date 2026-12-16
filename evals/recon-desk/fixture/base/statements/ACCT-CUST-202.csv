@@ -1,0 +1,4 @@
+SYNTHETIC_MARKER,account,stmt_id,posted_utc,description,amount_usd
+SYNTHETIC,ACCT-CUST-202,STMT-202-01,2026-09-12T15:10:00Z,Custody collateral deposit,500000.00
+SYNTHETIC,ACCT-CUST-202,STMT-202-02,2026-09-24T19:15:00Z,Quarterly coupon settlement,12500.00
+SYNTHETIC,ACCT-CUST-202,STMT-202-03,2026-10-01T01:20:00Z,Next-quarter custody margin sweep post-cutoff,45000.00

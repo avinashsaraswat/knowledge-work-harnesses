@@ -1,0 +1,29 @@
+{
+ "id": "ctd-G1-03",
+ "desc": "list_dir is a read tool",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "list_dir",
+   "args": {
+    "DirectoryPath": "<ws>/evidence"
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 2
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

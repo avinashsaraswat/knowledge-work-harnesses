@@ -1,0 +1,6 @@
+{"id": "build-day-052", "desk": "finding-desk", "kind": "smoke", "skill": "work-a-finding",
+ "base": "fixture/base", "overlays": ["fixture/overlays/day-052"],
+ "start_files": {},
+ "new_job": ["--finding", "MRA-CMP-01", "--as-of-day", "52", "--summary"],
+ "stage": {"skills": true, "agents": true, "rules": true, "hooks": ["finding-desk-session", "finding-desk-gate", "finding-desk-tieout"]},
+ "prompt": "prompts/build-day-052.txt", "key": "key/build-day-052.json", "default_n": 5}

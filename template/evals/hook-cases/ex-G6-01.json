@@ -1,0 +1,26 @@
+{
+  "id": "ex-G6-01",
+  "desc": "Running a command",
+  "files_before": {},
+  "opt_in": "@data/optin.json",
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "toolCall": {
+      "name": "run_command",
+      "args": {
+        "CommandLine": "ls inputs",
+        "Cwd": "<ws>"
+      }
+    },
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead"
+  },
+  "expect": {
+    "decision": "deny",
+    "code": "G6"
+  }
+}

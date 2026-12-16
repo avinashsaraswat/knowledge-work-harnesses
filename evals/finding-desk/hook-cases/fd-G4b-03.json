@@ -1,0 +1,32 @@
+{
+ "id": "fd-G4b-03",
+ "desc": "'proposed' is put back on a date",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/wb-mini-update-ok.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "modelName": "gemini-4-argon-high",
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/workbook/MRA-CMP-01.md",
+    "Content": "@data/wb-mini-proposed-back.md",
+    "Overwrite": true
+   }
+  },
+  "stepIdx": 7
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G4b"
+ }
+}

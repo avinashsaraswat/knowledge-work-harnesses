@@ -1,0 +1,65 @@
+{
+ "baseline": {
+  "accounts": [
+   "ACCT-OP-101",
+   "ACCT-CUST-202",
+   "ACCT-FEES-303"
+  ],
+  "close": "Q3-2026",
+  "conclusions": 0,
+  "desk": "recon-desk",
+  "manifest": {},
+  "person_blocks": [
+   [
+    "controller sign-off",
+    "## 8. Controller sign-off (for the Controller)\n\nClose status: [Controller to complete after reviewing reconciling breaks and signed rulings]\nSigned by: [Controller to complete]\nDate: [Controller to complete]"
+   ]
+  ],
+  "plan": "plan/close-plan.md",
+  "schema": 1
+ },
+ "desc": "clean Session 1 tie-out passes and writes checkpoint.json + paused for open human ruling",
+ "event": "Stop",
+ "expect": {
+  "decision": "none"
+ },
+ "files_after": {
+  ".desk/state/checkpoint.json": true,
+  ".desk/state/paused": "conv-lead\n"
+ },
+ "files_before": {
+  "inputs/office-sources.json": "@data/office-sources.json",
+  "out/run-report.md": "@data/golden-report.md",
+  "plan/close-plan.md": "@data/plan.md",
+  "statements/ACCT-CUST-202.csv": "@data/ACCT-CUST-202.csv",
+  "statements/ACCT-FEES-303.csv": "@data/ACCT-FEES-303.csv",
+  "statements/ACCT-OP-101.csv": "@data/ACCT-OP-101.csv",
+  "workpaper/Q3-2026.md": "@data/golden-wp.md",
+  "workpaper/rulings.md": "@data/rulings.md"
+ },
+ "hook": "recon-desk-tieout",
+ "id": "rcd-T0-pause",
+ "opt_in": {
+  "close": "Q3-2026",
+  "deck": "deck",
+  "desk": "recon-desk",
+  "ledger": "ledger",
+  "plan": "plan/close-plan.md",
+  "policy": "policy",
+  "report": "out/run-report.md",
+  "rulings": "workpaper/rulings.md",
+  "statements": "statements",
+  "workpaper": "workpaper/Q3-2026.md"
+ },
+ "payload": {
+  "conversationId": "conv-lead",
+  "terminationReason": "NO_TOOL_CALL",
+  "workspacePaths": [
+   "<ws>"
+  ]
+ },
+ "state": {
+  "lead": "conv-lead\n",
+  "workpaper-written": ""
+ }
+}

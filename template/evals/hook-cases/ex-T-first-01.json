@@ -1,0 +1,30 @@
+{
+  "id": "ex-T-first-01",
+  "desc": "The lead's final stop before any file differs from the baseline: no opinion",
+  "hook": "example-desk-stop",
+  "files_before": {
+    "inputs/request-2.md": "@data/request-2.md"
+  },
+  "opt_in": "@data/optin.json",
+  "baseline": "@data/baseline.json",
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead",
+    "terminationReason": "NO_TOOL_CALL",
+    "fullyIdle": true
+  },
+  "expect": {
+    "decision": "none"
+  },
+  "files_after": {
+    ".desk/state/stop-count": null,
+    ".desk/state/stop.json": null,
+    ".desk/state/stop-history.jsonl": null,
+    ".desk/state/stop-events.jsonl": true
+  }
+}

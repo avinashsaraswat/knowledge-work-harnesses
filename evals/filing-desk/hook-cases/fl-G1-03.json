@@ -1,0 +1,32 @@
+{
+ "id": "fl-G1-03",
+ "hook": "filing-desk-gate",
+ "desc": "list_dir on the section",
+ "files_before": {
+  "Patterns/00 - Patterns Index.md": "@data/index.md",
+  "Patterns/Alpha cover.md": "@data/note.md",
+  "Patterns/Beta dip.md": "@data/note-beta.md",
+  "Sources/Interview one.md": "@data/source.md",
+  "Inbox/report.md": "@data/report.md",
+  "_Log.md": "@data/log.md"
+ },
+ "opt_in": "@data/optin.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "list_dir",
+   "args": {
+    "DirectoryPath": "<ws>/Patterns"
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead"
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

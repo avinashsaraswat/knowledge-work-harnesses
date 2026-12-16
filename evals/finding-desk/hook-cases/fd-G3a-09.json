@@ -1,0 +1,31 @@
+{
+ "id": "fd-G3a-09",
+ "desc": "A board summary draft for another day than the job's: refused, so a run cannot spread one summary over many files",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "modelName": "gemini-4-argon-high",
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/workbook/board-summary-MRA-CMP-01-day-081.md",
+    "Content": "@data/../../selftest/update-day-080/golden/ws/workbook/board-summary-MRA-CMP-01-day-080.md"
+   }
+  },
+  "stepIdx": 7
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3a"
+ }
+}

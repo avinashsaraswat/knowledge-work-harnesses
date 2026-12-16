@@ -1,0 +1,35 @@
+{
+ "id": "fl-G3d-01",
+ "hook": "filing-desk-gate",
+ "desc": "An 11-byte append that takes a 999,990-byte log one byte over the cap; the gate adds the log's size on disk, unread",
+ "files_before": {
+  "Patterns/00 - Patterns Index.md": "@data/index.md",
+  "Patterns/Alpha cover.md": "@data/note.md",
+  "Patterns/Beta dip.md": "@data/note-beta.md",
+  "Sources/Interview one.md": "@data/source.md",
+  "Inbox/report.md": "@data/report.md",
+  "_Log.md": "@fill/999990"
+ },
+ "opt_in": "@data/optin.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/_Log.md",
+    "Content": "## [entry]\n",
+    "Append": true
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead"
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3d"
+ }
+}

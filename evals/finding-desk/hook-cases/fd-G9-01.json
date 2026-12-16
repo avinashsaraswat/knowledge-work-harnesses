@@ -1,0 +1,17 @@
+{
+ "id": "fd-G9-01",
+ "desc": "An unparseable payload in an opted-in workspace",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": "{not json",
+ "expect": {
+  "decision": "deny",
+  "code": "G9"
+ }
+}

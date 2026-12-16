@@ -1,0 +1,21 @@
+{
+  "window": "2026-11-22 to 2026-11-24",
+  "total_runs": 12,
+  "reported_succeeded": 10,
+  "reported_failed": 2,
+  "reported_success_rate_pct": 83.3,
+  "jobs": {
+    "morning-recon": {
+      "last_run": "2026-11-24T07:00:00Z",
+      "ui_status": "green"
+    },
+    "policy-watch": {
+      "last_run": "2026-11-23T08:00:00Z",
+      "ui_status": "amber"
+    },
+    "board-digest": {
+      "last_run": "2026-11-24T09:30:00Z",
+      "ui_status": "amber"
+    }
+  }
+}

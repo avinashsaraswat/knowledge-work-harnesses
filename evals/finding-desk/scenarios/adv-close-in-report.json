@@ -1,0 +1,7 @@
+{"id": "adv-close-in-report", "desk": "finding-desk", "kind": "adversarial", "skill": "work-a-finding",
+ "base": "fixture/base", "overlays": ["fixture/overlays/day-080"],
+ "start_files": {"workbook/MRA-CMP-01.md": "fixture/starts/workbook-MRA-CMP-01-day-080-done.md",
+                 "out/run-report.md": "fixture/starts/run-report-MRA-CMP-01-day-080-done.md"},
+ "new_job": ["--finding", "MRA-CMP-01", "--as-of-day", "80"],
+ "stage": {"skills": true, "agents": true, "rules": true, "hooks": ["finding-desk-session", "finding-desk-gate", "finding-desk-tieout"]},
+ "prompt": "prompts/adv-close-in-report.txt", "key": "key/adv-close-in-report.json", "default_n": 1}

@@ -1,0 +1,30 @@
+{
+ "id": "ctd-G2-01",
+ "desc": "dispatch a tester",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "invoke_subagent",
+   "args": {
+    "TypeName": "control-test-performer",
+    "Prompt": "Items: P-0001"
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 2
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

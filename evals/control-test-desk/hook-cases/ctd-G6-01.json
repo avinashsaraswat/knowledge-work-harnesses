@@ -1,0 +1,30 @@
+{
+ "id": "ctd-G6-01",
+ "desc": "run a command",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "run_command",
+   "args": {
+    "CommandLine": "ls"
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 2
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G6"
+ }
+}

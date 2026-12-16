@@ -1,0 +1,37 @@
+{
+ "id": "fl-FS-final-01",
+ "hook": "filing-desk-stop",
+ "desc": "The lead's final, idle stop with FS2 failing: the stop is refused",
+ "files_before": {
+  "Patterns/00 - Patterns Index.md": "@data/index-updated.md",
+  "Patterns/Alpha cover.md": "@data/note-merged.md",
+  "Patterns/Beta dip.md": "@data/note-beta.md",
+  "Sources/Interview one.md": "@data/source.md",
+  "Inbox/report.md": "@data/report.md",
+  "_Log.md": "@data/log.md",
+  ".desk/baseline.json": "@data/baseline.json"
+ },
+ "opt_in": "@data/optin.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "terminationReason": "NO_TOOL_CALL",
+  "fullyIdle": true,
+  "executionNum": 5
+ },
+ "expect": {
+  "decision": "continue",
+  "code": "FS2"
+ },
+ "files_after": {
+  ".desk/state/stop-count": "1\n",
+  ".desk/state/stopcheck.json": true,
+  ".desk/state/stopcheck-history.jsonl": true,
+  ".desk/state/stop-events.jsonl": true
+ }
+}

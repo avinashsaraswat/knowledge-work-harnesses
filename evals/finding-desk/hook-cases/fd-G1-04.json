@@ -1,0 +1,30 @@
+{
+ "id": "fd-G1-04",
+ "desc": "A read tool (grep_search) passes with no output",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "modelName": "gemini-4-argon-high",
+  "toolCall": {
+   "name": "grep_search",
+   "args": {
+    "SearchPath": "<ws>/evidence",
+    "Query": "Evidence ID"
+   }
+  },
+  "stepIdx": 7
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

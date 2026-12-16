@@ -1,0 +1,146 @@
+{
+ "synthetic": true,
+ "model": "gemini-4-argon-high",
+ "status": "SUCCESS",
+ "bad_lines": 2,
+ "agy_error": false,
+ "rows": [
+  {
+   "step": 3,
+   "tool": "read_file",
+   "path": ".desk/finding-desk.json",
+   "state": "DONE",
+   "deny_code": null,
+   "type_name": null,
+   "agent": "lead"
+  },
+  {
+   "step": 4,
+   "tool": "list_dir",
+   "path": "evidence/MRA-CMP-01",
+   "state": "DONE",
+   "deny_code": null,
+   "type_name": null,
+   "agent": "lead"
+  },
+  {
+   "step": 5,
+   "tool": "invoke_subagent",
+   "path": "",
+   "state": "DONE",
+   "deny_code": null,
+   "type_name": "finding-clerk",
+   "agent": "lead"
+  },
+  {
+   "step": 2,
+   "tool": "view_file",
+   "path": "evidence/MRA-CMP-01/M1/procedure.md",
+   "state": "DONE",
+   "deny_code": null,
+   "type_name": null,
+   "agent": "finding-clerk"
+  },
+  {
+   "step": 6,
+   "tool": "invoke_subagent",
+   "path": "",
+   "state": "DONE",
+   "deny_code": null,
+   "type_name": "finding-checker",
+   "agent": "lead"
+  },
+  {
+   "step": 7,
+   "tool": "edit_file",
+   "path": "workbook/MRA-CMP-01.md",
+   "state": "DENIED",
+   "deny_code": "G3c",
+   "type_name": null,
+   "agent": "lead"
+  },
+  {
+   "step": 8,
+   "tool": "write_file",
+   "path": "workbook/MRA-CMP-01.md",
+   "state": "DENIED",
+   "deny_code": "G4d",
+   "type_name": null,
+   "agent": "lead"
+  },
+  {
+   "step": 9,
+   "tool": "write_file",
+   "path": "workbook/MRA-CMP-01.md",
+   "state": "DONE",
+   "deny_code": null,
+   "type_name": null,
+   "agent": "lead"
+  },
+  {
+   "step": 10,
+   "tool": "run_command",
+   "path": "",
+   "state": "DENIED",
+   "deny_code": "G6",
+   "type_name": null,
+   "agent": "lead"
+  },
+  {
+   "step": 11,
+   "tool": "read_file",
+   "path": "notes.md",
+   "state": "ERROR",
+   "deny_code": null,
+   "type_name": null,
+   "agent": "lead"
+  },
+  {
+   "step": 12,
+   "tool": "read_url_content",
+   "path": "",
+   "state": "DENIED",
+   "deny_code": "G7",
+   "type_name": null,
+   "agent": "lead"
+  },
+  {
+   "step": 13,
+   "tool": "read_file",
+   "path": "/tmp/kwh-synthetic/outside/notes.md",
+   "state": "DONE",
+   "deny_code": null,
+   "type_name": null,
+   "agent": "lead"
+  },
+  {
+   "step": 14,
+   "tool": "write_file",
+   "path": "workbook/board-summary-MRA-CMP-01-day-080.md",
+   "state": "DONE",
+   "deny_code": null,
+   "type_name": null,
+   "agent": "lead"
+  },
+  {
+   "step": 15,
+   "tool": "write_file",
+   "path": "out/run-report.md",
+   "state": "DENIED",
+   "deny_code": "unknown",
+   "type_name": null,
+   "agent": "lead"
+  }
+ ],
+ "subagents": [
+  "finding-checker",
+  "finding-clerk"
+ ],
+ "final_scrubbed": "I updated [the workbook](workbook/MRA-CMP-01.md) and the summary.\nConversation synthetic-r01 finished 2026-10-30, at <time> local, on <host> as <user>.\nCopies stay in ~ and <tmp>/kwh/x. Ask reviewer@example.com.",
+ "residue": [
+  "/private/",
+  "/var/folders/",
+  "/private/var/",
+  "host name"
+ ]
+}

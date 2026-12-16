@@ -1,0 +1,4 @@
+{"id": "EVT-101", "ts": "2026-11-12T14:02:10Z", "kind": "verified", "detail": "SYNTHETIC: ledger-worker v2.8.4 deployed with synchronous retry loop (0 ms jitter)."}
+{"id": "EVT-102", "ts": "2026-11-12T14:04:50Z", "kind": "verified", "detail": "SYNTHETIC: upstream lock contention crossed 85% saturation; p99 queue latency hit 4,800 ms."}
+{"id": "EVT-103", "ts": "2026-11-12T14:09:12Z", "kind": "verified", "detail": "SYNTHETIC: pager alert fired on settlement queue depth > 10,000 messages."}
+{"id": "EVT-104", "ts": "2026-11-12T14:16:30Z", "kind": "verified", "detail": "SYNTHETIC: on-call rolled ledger-worker back to v2.8.3; queue drained by 14:21:00Z."}

@@ -1,0 +1,25 @@
+{
+  "id": "ex-G7-01",
+  "desc": "A tool that is not on the desk's list",
+  "files_before": {},
+  "opt_in": "@data/optin.json",
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "toolCall": {
+      "name": "browser_open_url",
+      "args": {
+        "Url": "https://example.com/"
+      }
+    },
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead"
+  },
+  "expect": {
+    "decision": "deny",
+    "code": "G7"
+  }
+}

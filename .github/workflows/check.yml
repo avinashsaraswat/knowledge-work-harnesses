@@ -1,0 +1,26 @@
+# Offline checks on Python 3.9 and 3.12. No agy, no secrets, no network calls beyond the
+# checkout and the interpreter setup. Receipts prove the agents' behaviour; this proves the rest.
+# Actions are pinned to full commit SHAs (looked up read-only on 2026-10-22).
+name: check
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  offline:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix: {py: ["3.9", "3.12"]}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1; full history for the append-only check
+        with: {fetch-depth: 0, persist-credentials: false}
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
+        with: {python-version: "${{ matrix.py }}"}
+      - name: checks
+        env:
+          BASE: ${{ github.event.pull_request.base.sha || github.event.before }}
+        run: |
+          if [ -z "$BASE" ] || [ "$BASE" = "0000000000000000000000000000000000000000" ]; then BASE=none; fi
+          python3 -I tools/check.py --ci --base "$BASE"
+          python3 -I try.py
+          if [ "${GITHUB_REF#refs/tags/v}" != "$GITHUB_REF" ]; then python3 -I tools/check.py --release; fi

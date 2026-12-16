@@ -1,0 +1,13 @@
+{
+  "desk": "filing-desk",
+  "order": 2,
+  "job": "File a report into an indexed set of notes",
+  "status": "unmeasured",
+  "skills": {"file-a-report": "measured"},
+  "bars": {
+    "proposed": true,
+    "file-report": {"n": 10, "pass_at_least": 8, "headline": "passed every gating check (FA01-FA11)"},
+    "control-create": {"n": 3, "pass_at_least": 3, "label": "a test of the control's design"},
+    "heldout-file": {"n": 5, "pass_at_least": 3, "label": "held out, written after freeze, reported separately"}
+  }
+}

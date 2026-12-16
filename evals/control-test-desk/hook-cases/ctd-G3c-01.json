@@ -1,0 +1,30 @@
+{
+ "id": "ctd-G3c-01",
+ "desc": "a partial edit",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "edit_file",
+   "args": {
+    "Path": "<ws>/workpaper/C-AP-07.md"
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 2
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3c"
+ }
+}

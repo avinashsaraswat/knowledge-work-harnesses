@@ -1,0 +1,8 @@
+{
+  "name": "finding-desk",
+  "displayName": "Finding desk",
+  "version": "0.1.0",
+  "description": "Keeps one supervisory finding's remediation workbook true to its evidence folder with a team of agents in which only the lead writes. Read-only agents re-derive every state, a gate refuses closure, and a script ties out the workbook before the run can end. Synthetic data only.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": ["/finding-desk:work-a-finding Update the workbook from the evidence folder as of the day in .desk/finding-desk.json and regenerate the board summary."]
+}

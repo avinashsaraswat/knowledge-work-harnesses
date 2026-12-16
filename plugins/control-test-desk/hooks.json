@@ -1,0 +1,5 @@
+{
+  "control-test-desk-session": {"enabled": false, "SessionStart": [{"type": "command", "command": "python3 -I scripts/session.py", "timeout": 5}]},
+  "control-test-desk-gate":    {"enabled": false, "PreToolUse": [{"matcher": "", "hooks": [{"type": "command", "command": "python3 -I scripts/gate.py", "timeout": 10}]}]},
+  "control-test-desk-tieout":  {"enabled": false, "Stop": [{"type": "command", "command": "python3 -I scripts/tieout.py --hook", "timeout": 10}]}
+}

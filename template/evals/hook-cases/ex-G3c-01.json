@@ -1,0 +1,27 @@
+{
+  "id": "ex-G3c-01",
+  "desc": "A partial edit of the result",
+  "files_before": {},
+  "opt_in": "@data/optin.json",
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "toolCall": {
+      "name": "edit_file",
+      "args": {
+        "Path": "<ws>/out/result.md",
+        "Old": "R-1",
+        "New": "R-9"
+      }
+    },
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead"
+  },
+  "expect": {
+    "decision": "deny",
+    "code": "G3c"
+  }
+}

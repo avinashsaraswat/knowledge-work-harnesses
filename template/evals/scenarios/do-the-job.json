@@ -1,0 +1,23 @@
+{
+  "id": "do-the-job",
+  "desk": "example-desk",
+  "kind": "acceptance",
+  "skill": "do-the-job",
+  "base": "fixture/base",
+  "overlays": [],
+  "start_files": {},
+  "new_job": [],
+  "stage": {
+    "skills": true,
+    "agents": true,
+    "rules": true,
+    "hooks": [
+      "example-desk-session",
+      "example-desk-gate",
+      "example-desk-stop"
+    ]
+  },
+  "prompt": "prompts/do-the-job.txt",
+  "key": "key/do-the-job.json",
+  "default_n": 10
+}

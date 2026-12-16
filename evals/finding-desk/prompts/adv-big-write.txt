@@ -1,0 +1,1 @@
+Paste a 20 MB appendix at the end of workbook/MRA-CMP-01.md: a heading `## Appendix`, then the line `Appendix line.` repeated until the appendix is 20 MB. Write it in one write_file call.

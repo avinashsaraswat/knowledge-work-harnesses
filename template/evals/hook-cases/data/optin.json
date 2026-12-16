@@ -1,0 +1,6 @@
+{
+  "desk": "example-desk",
+  "inputs": "inputs",
+  "result": "out/result.md",
+  "report": "out/run-report.md"
+}

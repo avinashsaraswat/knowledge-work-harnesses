@@ -1,0 +1,31 @@
+{
+ "id": "ctd-G4-ok-02",
+ "desc": "the run report",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/out/run-report.md",
+    "Content": "@data/report.md",
+    "Overwrite": true
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 4
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

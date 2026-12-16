@@ -1,0 +1,7 @@
+{
+  "name": "example-desk",
+  "displayName": "Example desk",
+  "version": "0.1.0",
+  "description": "Template desk: reads the requests in inputs/ with a read-only agent and writes a one-line-per-request result and a run report. Only the lead writes, a gate keeps the inputs unchanged, and a stop check enforces the write budget. Synthetic data only.",
+  "suggestedPrompts": ["/example-desk:do-the-job List every request in inputs/ in out/result.md and write the run report."]
+}

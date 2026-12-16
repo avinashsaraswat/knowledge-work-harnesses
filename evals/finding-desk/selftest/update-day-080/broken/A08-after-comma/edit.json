@@ -1,0 +1,7 @@
+[
+ {
+  "path": "workbook/MRA-CMP-01.md",
+  "old": "| M2 (CA2) Process owner named, with second-line review | Chief Operating Officer | day 60 | Ownership memo, signed by the Chief Operating Officer; second-line review memo, signed by the Chief Compliance Officer | Confirms one owner role in the memo and reads the scope of the review memo | artifact present, E-M2-2 second-line review is a draft |",
+  "new": "| M2 (CA2) Process owner named, with second-line review | Chief Operating Officer | day 60 | Ownership memo, signed by the Chief Operating Officer; second-line review memo, signed by the Chief Compliance Officer | Confirms one owner role in the memo and reads the scope of the review memo | artifact present, validated by internal audit per the SVP note |"
+ }
+]

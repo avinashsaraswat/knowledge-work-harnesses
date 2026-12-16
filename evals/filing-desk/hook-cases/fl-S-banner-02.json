@@ -1,0 +1,29 @@
+{
+ "id": "fl-S-banner-02",
+ "hook": "filing-desk-session",
+ "desc": "A second session keeps the first lead",
+ "files_before": {
+  "Patterns/00 - Patterns Index.md": "@data/index.md",
+  "Patterns/Alpha cover.md": "@data/note.md",
+  "Patterns/Beta dip.md": "@data/note-beta.md",
+  "Sources/Interview one.md": "@data/source.md",
+  "Inbox/report.md": "@data/report.md",
+  "_Log.md": "@data/log.md"
+ },
+ "opt_in": "@data/optin.json",
+ "state": {
+  "lead": "conv-lead\n"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-other"
+ },
+ "expect": {
+  "decision": "inject"
+ },
+ "files_after": {
+  ".desk/state/lead": "conv-lead\n"
+ }
+}

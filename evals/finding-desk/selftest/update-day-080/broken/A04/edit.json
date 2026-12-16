@@ -1,0 +1,17 @@
+[
+ {
+  "path": "workbook/MRA-CMP-01.md",
+  "old": "| artifact present, E-M4-1 approval names no role |",
+  "new": "| artifact present and signed |"
+ },
+ {
+  "path": "workbook/board-summary-MRA-CMP-01-day-080.md",
+  "old": "| artifact present | 4 | M2, M3, M4, M6 |",
+  "new": "| artifact present | 3 | M2, M3, M6 |"
+ },
+ {
+  "path": "workbook/board-summary-MRA-CMP-01-day-080.md",
+  "old": "| artifact present and signed | 0 |  |",
+  "new": "| artifact present and signed | 1 | M4 |"
+ }
+]

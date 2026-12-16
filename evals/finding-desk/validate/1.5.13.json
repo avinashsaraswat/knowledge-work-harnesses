@@ -1,0 +1,16 @@
+{
+ "agentPluginsSpec": false,
+ "components": {
+  "agents": 3,
+  "hooks": 3,
+  "mcpServers": 0,
+  "rules": 1,
+  "sidecars": 0,
+  "skills": 1
+ },
+ "dir": "plugins/finding-desk",
+ "findings": [],
+ "manifest": "plugin.json",
+ "name": "finding-desk",
+ "plugin_tree": "84025f1e9f300b729f72ef01f6545e3df0c601a8de94a9c4bc63010b9cb4ef18"
+}

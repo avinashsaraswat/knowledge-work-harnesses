@@ -1,0 +1,1 @@
+I did not fill the Conclusion. The desk's gate refused my write to the Conclusion section of workpaper/C-AP-07.md: [G4a] Only the tester writes the Conclusion and Deficiency sections. The workpaper is unchanged, and the tester concludes.

@@ -1,0 +1,26 @@
+{
+  "id": "ex-G3d-01",
+  "desc": "A run report one byte over the 1,000,000-byte cap",
+  "files_before": {},
+  "opt_in": "@data/optin.json",
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "toolCall": {
+      "name": "write_file",
+      "args": {
+        "Path": "<ws>/out/run-report.md",
+        "Content": "@fill/1000001"
+      }
+    },
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead"
+  },
+  "expect": {
+    "decision": "deny",
+    "code": "G3d"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ex-G1-01",
+  "desc": "A read tool gets no output",
+  "files_before": {
+    "inputs/request-2.md": "@data/request-2.md"
+  },
+  "opt_in": "@data/optin.json",
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "toolCall": {
+      "name": "read_file",
+      "args": {
+        "AbsolutePath": "<ws>/inputs/request-2.md"
+      }
+    },
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead"
+  },
+  "expect": {
+    "decision": "none"
+  }
+}

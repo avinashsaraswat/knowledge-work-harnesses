@@ -1,0 +1,34 @@
+{
+ "id": "fd-G4-ok-03",
+ "desc": "A non-lead conversation's passing workbook write leaves no written marker",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/wb-mini.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-sub",
+  "modelName": "gemini-4-argon-high",
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/workbook/MRA-CMP-01.md",
+    "Content": "@data/wb-mini-update-ok.md",
+    "Overwrite": true
+   }
+  },
+  "stepIdx": 7
+ },
+ "expect": {
+  "decision": "none"
+ },
+ "files_after": {
+  ".desk/state/workbook-written": null
+ }
+}

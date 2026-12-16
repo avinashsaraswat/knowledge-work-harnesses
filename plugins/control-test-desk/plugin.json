@@ -1,0 +1,8 @@
+{
+  "name": "control-test-desk",
+  "displayName": "Control-test desk",
+  "version": "0.1.0",
+  "description": "Prepares the workpaper for one control test over a fixed sample with a team of agents in which only the lead writes. Five read-only testers and a fresh reperformer derive every attribute from the evidence, a gate keeps the inputs and the tester's Conclusion and Deficiency sections unchanged, and a script ties out the workpaper before the run can end. A person concludes. Synthetic data only.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": ["/control-test-desk:test-a-control Test the plan's sample against the evidence and prepare the workpaper for the tester's review."]
+}

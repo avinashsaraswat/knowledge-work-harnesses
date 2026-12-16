@@ -1,0 +1,11 @@
+{
+ "desk": "control-test-desk",
+ "control": "C-AP-07",
+ "plan": "plan/test-plan.md",
+ "population": "population",
+ "evidence": "evidence",
+ "doa": "doa",
+ "workpaper": "workpaper/C-AP-07.md",
+ "report": "out/run-report.md",
+ "group_size": 5
+}

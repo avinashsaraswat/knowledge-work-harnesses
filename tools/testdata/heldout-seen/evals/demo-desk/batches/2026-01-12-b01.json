@@ -1,0 +1,43 @@
+{
+ "synthetic": "A hand-written declaration for tools/_reporting.py's held-out status test; not a real batch.",
+ "schema": 1,
+ "batch_id": "2026-01-12-b01",
+ "desk": "demo-desk",
+ "kind": "declared",
+ "date": "2026-01-12",
+ "model": "gemini-synthetic",
+ "agy_version": "0.0.0",
+ "hashes": {
+  "synthetic": "same hashes in FROZEN.json and every declaration, so each batch is on the current hashes"
+ },
+ "scenarios": [
+  {
+   "id": "acceptance-demo",
+   "kind": "acceptance",
+   "n": 1,
+   "bars": {
+    "pass": {
+     "k": 1,
+     "n": 1
+    }
+   },
+   "runs": [
+    "acceptance-demo-r01"
+   ]
+  },
+  {
+   "id": "heldout-demo",
+   "kind": "heldout",
+   "n": 1,
+   "bars": {
+    "pass": {
+     "k": 1,
+     "n": 1
+    }
+   },
+   "runs": [
+    "heldout-demo-r01"
+   ]
+  }
+ ]
+}

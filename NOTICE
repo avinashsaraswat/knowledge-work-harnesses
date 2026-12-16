@@ -1,0 +1,26 @@
+knowledge-work-harnesses
+Copyright 2026 Avinash Saraswat
+
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+Google Antigravity and Gemini are trademarks of Google LLC. All other company
+and product names are trademarks of the companies with which they are
+associated.
+
+Public sources the fixtures follow
+
+The finding desk's fixture uses the five-part format for a supervisory
+finding (concern, cause, consequence, corrective action, commitment)
+described in Office of the Comptroller of the Currency, PPM 5400-11,
+"Matters Requiring Attention", August 27, 2026:
+https://www.occ.gov/news-issuances/news-releases/2026/ppm-5400-11.pdf
+
+Only the format is used. The fixture text is written fresh. Every bank,
+agency, person and document in the fixtures is invented, and no regulator
+issued anything in this repository.
+
+No professional advice
+
+This repository and its synthetic fixtures are software verification examples
+and are not audit, accounting, legal, investment or regulatory compliance
+advice.

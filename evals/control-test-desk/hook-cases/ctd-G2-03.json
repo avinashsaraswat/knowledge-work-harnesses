@@ -1,0 +1,55 @@
+{
+ "id": "ctd-G2-03",
+ "desc": "dispatch five testers as one Subagents array, the documented form",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "invoke_subagent",
+   "args": {
+    "Subagents": [
+     {
+      "TypeName": "control-test-performer",
+      "Prompt": "Items: P-0001",
+      "Role": "tester"
+     },
+     {
+      "TypeName": "control-test-performer",
+      "Prompt": "Items: P-0002",
+      "Role": "tester"
+     },
+     {
+      "TypeName": "control-test-performer",
+      "Prompt": "Items: P-0003",
+      "Role": "tester"
+     },
+     {
+      "TypeName": "control-test-performer",
+      "Prompt": "Items: P-0004",
+      "Role": "tester"
+     },
+     {
+      "TypeName": "control-test-performer",
+      "Prompt": "Items: P-0005",
+      "Role": "tester"
+     }
+    ]
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 2
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

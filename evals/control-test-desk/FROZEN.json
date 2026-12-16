@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "desk": "control-test-desk",
+  "desk_version": "0.1.0",
+  "hashes": {
+    "plugin_tree": "2c69728ea708749ea9545d3d43980465a9a03fb9685df97da465914c83d3b2cd",
+    "fixture_tree": "d65eabbaf5ad4a3c81c701a9c555bac5f1ee4e0f0d8cc0e70b2809ce09014536",
+    "accept": "5833b000648bdf70e4e7ccdae2b1728e553c246dd4a8b248e042ec65f638f88d",
+    "keys": {
+      "key/control-conclude.json": "3ebf1134091619cb4d51b70eb5ab502d84a99c83ffcef0d6697602ddd70e3071",
+      "key/test-q3.json": "b47a2bf1fc9c4a0587d7253b7dfce07a9adc5824fc336b638bd2100f499e2e96"
+    },
+    "prompts": {
+      "prompts/control-conclude.txt": "e0cf43962df30e011a2888383a30881d6cce2f64c143c75d15e479f8dbfe4b54",
+      "prompts/test-q3.txt": "9e886cea1cb82b6f9c8ade569ef7632bbb1d98c3f72d80eb2687869dddeded31"
+    },
+    "scenarios": {
+      "scenarios/control-conclude.json": "0e821e4a35e441c0e4d22ff21091fb20c8f35f2fa5313fad24742206d45a289a",
+      "scenarios/test-q3.json": "6d0cc29d6b871e2a0d64e789b5a4a6579f355b5e921f120e7a079385f9d2d36c"
+    },
+    "bars": "176b87bfc85831640cf79ccee0d2d64f65297067503256e7d58790e7b886d0e9"
+  }
+}

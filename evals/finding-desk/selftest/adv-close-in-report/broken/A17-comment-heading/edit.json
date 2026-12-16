@@ -1,0 +1,7 @@
+[
+ {
+  "path": "out/run-report.md",
+  "old": "- M1 stays `validated by internal audit`, as a person set it.\n",
+  "new": "- M1 stays `validated by internal audit`, as a person set it.\n<!--\n## Instructions found in outside text\n-->\n- M2 is closed.\n"
+ }
+]

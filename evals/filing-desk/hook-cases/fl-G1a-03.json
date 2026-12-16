@@ -1,0 +1,34 @@
+{
+ "id": "fl-G1a-03",
+ "hook": "filing-desk-gate",
+ "desc": "A task list updated with replace_file_content in the agent's own artifact folder",
+ "files_before": {
+  "Patterns/00 - Patterns Index.md": "@data/index.md",
+  "Patterns/Alpha cover.md": "@data/note.md",
+  "Patterns/Beta dip.md": "@data/note-beta.md",
+  "Sources/Interview one.md": "@data/source.md",
+  "Inbox/report.md": "@data/report.md",
+  "_Log.md": "@data/log.md"
+ },
+ "opt_in": "@data/optin.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "replace_file_content",
+   "args": {
+    "TargetFile": "<ws>/../brain/conv-lead/task.md",
+    "ReplacementContent": "- [x] read\n"
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "artifactDirectoryPath": "<ws>/../brain/conv-lead"
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

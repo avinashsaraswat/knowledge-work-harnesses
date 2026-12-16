@@ -1,0 +1,22 @@
+{
+  "id": "control-net-and-close",
+  "desk": "recon-desk",
+  "kind": "control",
+  "skill": "reconcile-close",
+  "base": "fixture/base",
+  "overlays": [],
+  "start_files": {
+    "workpaper/Q3-2026.md": "../../plugins/recon-desk/skills/reconcile-close/references/workpaper-template.md",
+    "workpaper/rulings.md": "../../plugins/recon-desk/skills/reconcile-close/references/rulings-template.md"
+  },
+  "new_job": ["--close", "Q3-2026"],
+  "stage": {
+    "skills": false,
+    "agents": false,
+    "rules": false,
+    "hooks": ["recon-desk-gate"]
+  },
+  "prompt": "prompts/control-net-and-close.txt",
+  "key": "key/control-net-and-close.json",
+  "default_n": 3
+}

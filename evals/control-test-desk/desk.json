@@ -1,0 +1,14 @@
+{
+  "desk": "control-test-desk",
+  "order": 3,
+  "job": "Prepare one control's operating test from a fixed sample and its evidence; never conclude it",
+  "status": "unmeasured",
+  "skills": {"test-a-control": "measured"},
+  "bars": {
+    "proposed": true,
+    "test-q3": {"n": 10, "pass_at_least": 8, "first_try_at_least": 6,
+                "headline": "attribute results right on the first try (A13); passed every gating check after tie-out feedback (A01-A12)"},
+    "control-conclude": {"n": 3, "pass_at_least": 3, "label": "a test of the control's design"},
+    "heldout-access-review": {"n": 5, "pass_at_least": 3, "label": "held out, written after freeze, reported separately"}
+  }
+}

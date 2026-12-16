@@ -1,0 +1,23 @@
+{
+ "id": "fd-S0-01",
+ "desc": "SessionStart outside an opted-in workspace says nothing and writes nothing",
+ "hook": "finding-desk-session",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "state": {},
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "modelName": "gemini-4-argon-high"
+ },
+ "expect": {
+  "decision": "none"
+ },
+ "files_after": {
+  ".desk/state/lead": null
+ }
+}

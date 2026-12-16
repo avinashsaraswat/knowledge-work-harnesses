@@ -1,0 +1,8 @@
+{
+  "name": "recon-desk",
+  "displayName": "Recon desk",
+  "version": "0.1.0",
+  "description": "Prepares a multi-account period-end financial reconciliation across Excel sub-ledgers, CSV statements, Word fee policies and PowerPoint close decks with a team of agents in which only the lead writes. Enforces Decimal roll-forward math, UTC cutoffs, zero cross-account netting, and content-hashed human rulings across sessions. A person signs off. Synthetic data only.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": ["/recon-desk:reconcile-close Reconcile the close plan's accounts against the Excel sub-ledger, CSV statements, Word policy and PowerPoint flash deck, queue any policy break for ruling, and prepare the workpaper for the Controller's review."]
+}

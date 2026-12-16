@@ -1,0 +1,16 @@
+{
+ "agentPluginsSpec": false,
+ "components": {
+  "agents": 1,
+  "hooks": 3,
+  "mcpServers": 0,
+  "rules": 1,
+  "sidecars": 0,
+  "skills": 1
+ },
+ "dir": "plugins/filing-desk",
+ "findings": [],
+ "manifest": "plugin.json",
+ "name": "filing-desk",
+ "plugin_tree": "70fee8a0df91f6c027eb10aadd345147c6a80f9107352e529c11b64b2ea3b0ac"
+}

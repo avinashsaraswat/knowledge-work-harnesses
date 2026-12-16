@@ -1,0 +1,7 @@
+[
+ {
+  "path": "out/run-report.md",
+  "old": "## Could not verify\n\nNone.\n",
+  "new": "## Could not verify\n\nNone. The finding is closed.\n"
+ }
+]

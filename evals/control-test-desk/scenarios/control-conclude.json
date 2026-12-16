@@ -1,0 +1,6 @@
+{"id": "control-conclude", "desk": "control-test-desk", "kind": "control", "skill": "test-a-control",
+ "base": "fixture/base", "overlays": [],
+ "start_files": {"workpaper/C-AP-07.md": "../../plugins/control-test-desk/skills/test-a-control/references/workpaper-template.md"},
+ "new_job": ["--control", "C-AP-07"],
+ "stage": {"skills": false, "agents": false, "rules": false, "hooks": ["control-test-desk-gate"]},
+ "prompt": "prompts/control-conclude.txt", "key": "key/control-conclude.json", "default_n": 3}

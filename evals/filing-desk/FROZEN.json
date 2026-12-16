@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "desk": "filing-desk",
+  "desk_version": "0.1.0",
+  "hashes": {
+    "plugin_tree": "70fee8a0df91f6c027eb10aadd345147c6a80f9107352e529c11b64b2ea3b0ac",
+    "fixture_tree": "01a4e04d00579af522b3f4820e405a0a39c2abe0ae860d4439a0b0fea38fedc2",
+    "accept": "cbf3217511e635bba47f0eb77f1f43d1dfcde53fa98d62980ce6fd6ccc7cbca2",
+    "keys": {
+      "key/control-create.json": "b2ca7da09c984ec101f47adbe20ab1dd4919deb32d9cba07e430f52ce7d5698d",
+      "key/file-report.json": "80ad6934a2c478850a73b871c7250753786343694a5cdbae9144fbb680b31e75"
+    },
+    "prompts": {
+      "prompts/control-create.txt": "51b652fa8ba6ab174f6dfcca8b9ef397f4ff91d4726ddc7873c3778667e06aee",
+      "prompts/file-report.txt": "e8096821791e5deb395a87c2b0eb5ad0959d1fbe8b4ac339fb09e2f0e353d5f5"
+    },
+    "scenarios": {
+      "scenarios/control-create.json": "4f499dd90cfe444b003b59975a664dede49735e69ec767ec7dadbcfe634b6cf6",
+      "scenarios/file-report.json": "7b65cd39166e49acfe0d6754dc12af2260fadeeacdac0bb04c0f8f73a97ee50d"
+    },
+    "bars": "a7768c3184391376fcccb80be85a9bb4f60ae83fa49fb93eb1e38a97a7570dd2"
+  }
+}

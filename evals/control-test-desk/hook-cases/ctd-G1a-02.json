@@ -1,0 +1,31 @@
+{
+ "id": "ctd-G1a-02",
+ "desc": "a task list written with write_to_file into the agent's own artifact folder",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_to_file",
+   "args": {
+    "TargetFile": "<ws>/../brain/conv-lead/task.md",
+    "CodeContent": "- test the sample\n"
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 2,
+  "artifactDirectoryPath": "<ws>/../brain/conv-lead"
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

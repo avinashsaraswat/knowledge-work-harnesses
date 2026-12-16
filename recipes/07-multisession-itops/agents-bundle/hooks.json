@@ -1,0 +1,37 @@
+{
+  "itops-readout-session": {
+    "enabled": false,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 -I scripts/session.py",
+        "timeout": 5
+      }
+    ]
+  },
+  "itops-readout-gate": {
+    "enabled": false,
+    "PreToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I scripts/itops_gate.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "itops-readout-stop": {
+    "enabled": false,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 -I scripts/itops_stop.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

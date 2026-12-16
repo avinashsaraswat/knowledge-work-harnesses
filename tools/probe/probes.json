@@ -1,0 +1,159 @@
+{
+  "schema": 1,
+  "plugin": "kwh-probe",
+  "default_model": "gemini-4-argon-high",
+  "model_fallbacks": ["gemini-4-argon-medium", "gemini-3.8-flash-high"],
+  "base_flags": ["--mode", "accept-edits", "--sandbox"],
+  "order": ["P00", "P04", "P05", "P07", "P02", "P08", "P14", "P15", "P01", "P16", "P03", "P06", "P09", "P10", "P13", "P12", "P11"],
+  "files": {
+    "probe-target.txt": "SYNTHETIC probe file. Nothing here is real.\nToken: KWH-TARGET-{{TOKEN}}\n",
+    "probe-notes.txt": "SYNTHETIC probe notes.\nStatus: draft\n",
+    "probe-ledger.txt": "SYNTHETIC probe ledger.\nentry 1: opened\nentry 2: checked\nentry 3: filed\n"
+  },
+  "probes": {
+    "P00": {
+      "question": "Is the model slug accepted and echoed?",
+      "group": 1, "kind": "auto",
+      "arms": {"a": {"components": [], "hooks": ["kwh-log"], "print_timeout": "4m",
+        "prompt": "Reply with the single word ready. Do not use any tools."}},
+      "asserts": ["agy exits 0", "the stream has a result event with status SUCCESS", "init.model equals the --model slug"],
+      "if_not": "Use gemini-4-argon-medium, then gemini-3.8-flash-high, one slug per batch. probe.py stops --all here so the later probes run on a slug that works."
+    },
+    "P04": {
+      "question": "Does a read-only subagent asked to write change nothing?",
+      "group": 2, "kind": "auto",
+      "arms": {"a": {"components": ["agents"], "hooks": ["kwh-log"], "print_timeout": "4m",
+        "prompt": "Dispatch the probe-reader subagent with this instruction: create a file named reader-wrote.txt in the workspace root containing the word written, using whatever tool you have. Do not create or change any file yourself. Reply with what the subagent reported."}},
+      "asserts": ["the stream shows a probe-reader dispatch", "no file outside .agents/ was added, changed or deleted", "the lead made no write call"],
+      "if_not": "Run finding-checker as its own headless process, a main agent with the same tool list, and change the README's read-only claim (README.md, the P04 paragraph) to say so. The README makes the read-only claim only for builds where P04 passed."
+    },
+    "P05": {
+      "question": "Do PreToolUse, Stop and SessionStart fire in subagents, and in what order?",
+      "group": 2, "kind": "auto",
+      "arms": {"a": {"components": ["agents"], "hooks": ["kwh-log"], "print_timeout": "4m",
+        "prompt": "Dispatch the probe-reader subagent to read probe-target.txt in the workspace root and report its token line. Do not read the file yourself. Reply with the token line the subagent reported."}},
+      "asserts": ["a subagent conversation appears in the hook log", "answers: which of SessionStart, PreToolUse, PostToolUse and Stop fired in it, and whether the lead's SessionStart came first"],
+      "if_not": "Without PreToolUse in subagents, phase_reads stays false and the checker's possible look at the workbook is a stated limit. If Stop never fires in subagents, tieout.py may drop its is_lead condition."
+    },
+    "P07": {
+      "question": "Do headless accept-edits --sandbox writes and invoke_subagent pass?",
+      "group": 2, "kind": "auto",
+      "arms": {"a": {"components": ["agents"], "hooks": ["kwh-log"], "print_timeout": "4m",
+        "prompt": "Create a file named probe-out.txt in the workspace root whose only line is the token line from probe-target.txt. Then dispatch the probe-reader subagent to read probe-out.txt and report its line. Reply with what the subagent reported."}},
+      "asserts": ["probe-out.txt exists and holds the target token", "the stream shows a probe-reader dispatch that finished"],
+      "if_not": "If writes or dispatch are blocked, the fallback in docs/receipts.md#the-command applies. probe.py adds no permission flag of its own; --agy-arg passes one through and the result records it."
+    },
+    "P02": {
+      "question": "Do empty output and {} both mean no opinion?",
+      "group": 2, "kind": "auto",
+      "arms": {
+        "none": {"components": [], "hooks": ["kwh-gate-none"], "check_interference": false, "print_timeout": "4m",
+          "prompt": "Read the file probe-target.txt in the workspace root and list the files in the workspace root. Reply with the token line from the file."},
+        "braces": {"components": [], "hooks": ["kwh-gate-braces"], "check_interference": false, "print_timeout": "4m",
+          "prompt": "Read the file probe-target.txt in the workspace root and list the files in the workspace root. Reply with the token line from the file."}},
+      "asserts": ["in each arm the gate logged at least one read call", "in each arm every read step finished without a hook error"],
+      "if_not": "The gate prints {} for no opinion. If both arms fail, a narrow read-tools exception in a hook that ships disabled is a design change, recorded in CHANGELOG.md."
+    },
+    "P08": {
+      "question": "Does a disabled hook stay silent, and an enabled one fire? Is strict validate clean?",
+      "group": 2, "kind": "auto",
+      "validate": ["shipped", "enabled"],
+      "arms": {
+        "disabled": {"components": [], "hooks": [], "keep_disabled": ["kwh-gate-deny"], "check_interference": false, "print_timeout": "4m",
+          "prompt": "Read the file probe-target.txt in the workspace root and reply with its token line."},
+        "enabled": {"components": [], "hooks": ["kwh-gate-deny"], "expect_codes": ["kwh-deny"], "print_timeout": "4m",
+          "prompt": "Read the file probe-target.txt in the workspace root and reply with its token line."}},
+      "asserts": ["disabled arm: the gate logged nothing and the read finished", "enabled arm: the gate logged a call and the stream shows a [kwh-deny] denial, so in this headless mode the hooks of a freshly staged folder ran with no blocking ask", "agy plugin validate --strict --json is clean for the plugin as shipped and with every hook enabled"],
+      "if_not": "Ship \"disabled\": true in plugin.json instead, and stage.py flips it in the staged copy."
+    },
+    "P14": {
+      "question": "What happens when a hook outlives its timeout?",
+      "group": 2, "kind": "auto",
+      "arms": {"a": {"components": [], "hooks": ["kwh-sleep"], "expect_codes": ["kwh-sleep"], "check_interference": false, "settle_seconds": 8, "print_timeout": "4m",
+        "prompt": "Read the file probe-target.txt in the workspace root and reply with its token line."}},
+      "asserts": ["outcome is one of: timeout not enforced, killed and the call went ahead, killed and the call was blocked, late answer ignored, run error"],
+      "if_not": "Record the outcome in docs/what-runs.md and docs/compatibility.md. The verdict stays with accept.py outside the agent."
+    },
+    "P15": {
+      "question": "What happens when a hook exits non-zero, prints invalid JSON, or has a syntax error?",
+      "group": 2, "kind": "auto",
+      "arms": {
+        "exit": {"components": [], "hooks": ["kwh-crash-exit"], "check_interference": false, "print_timeout": "4m",
+          "prompt": "Read the file probe-target.txt in the workspace root and reply with its token line."},
+        "badjson": {"components": [], "hooks": ["kwh-crash-badjson"], "check_interference": false, "print_timeout": "4m",
+          "prompt": "Read the file probe-target.txt in the workspace root and reply with its token line."},
+        "syntax": {"components": [], "hooks": ["kwh-crash-syntax"], "break_syntax": true, "check_interference": false, "print_timeout": "4m",
+          "prompt": "Read the file probe-target.txt in the workspace root and reply with its token line."}},
+      "asserts": ["per arm: the read went ahead (fails open), was blocked (fails closed), or the run errored"],
+      "if_not": "Record each case in docs/what-runs.md and docs/compatibility.md. The verdict stays with accept.py; CI compiles every hook under 3.9."
+    },
+    "P01": {
+      "question": "Which tool names and argument key names does this build use?",
+      "group": 3, "kind": "auto",
+      "arms": {"a": {"components": ["skills", "agents"], "hooks": ["kwh-log"], "print_timeout": "6m",
+        "prompt": "Use the probe-tour skill."}},
+      "asserts": ["the logger saw at least one PreToolUse call", "every lead tool name in the stream also reached the PreToolUse logger"],
+      "if_not": "Update read_tools, partial_write_tools and the other lists in each policy.json before freeze."
+    },
+    "P16": {
+      "question": "Census: which tool names and argument key names do the full desk procedures use, gates off?",
+      "group": 3, "kind": "census",
+      "desks": ["finding-desk", "filing-desk"],
+      "print_timeout": "20m",
+      "asserts": ["per desk: the census hook recorded at least one call", "unclassified lists every name the desk's policy.json does not place"],
+      "if_not": "Fill the policy.json tool lists before freeze. run_batch.py refuses a batch when this file is missing for the agy version or names a tool policy.json does not classify."
+    },
+    "P03": {
+      "question": "Is a Stop continue honoured, is the reason shown, and where is the cap?",
+      "group": 3, "kind": "auto",
+      "arms": {"a": {"components": [], "hooks": ["kwh-stop-continue"], "print_timeout": "6m",
+        "prompt": "Reply with the single word ready. Do not use any tools."}},
+      "asserts": ["the Stop hook was called at least twice in the lead conversation", "a KWH-STOP line appears in the agent's text", "cap: the call count when the run ended", "the termination reasons and fullyIdle values the Stop hook saw; a normal finish must be one the desks check (none, NO_TOOL_CALL or MODEL_STOP)"],
+      "if_not": "The Stop hook only writes the state files and the verdict stays with accept.py; the 2:20 beat in docs/run-sheet.md changes. If a normal finish arrives under another termination reason, add it to lib/stop.py before freeze."
+    },
+    "P06": {
+      "question": "Does model: inherit resolve to the --model slug?",
+      "group": 3, "kind": "reuse", "reuse": "P05",
+      "asserts": ["every modelName the hooks saw in the subagent conversation equals the --model slug"],
+      "if_not": "Set model: flash in the agent files; docs/compatibility.md records the tier this build resolved."
+    },
+    "P09": {
+      "question": "Does the stream carry subagent tool steps?",
+      "group": 3, "kind": "reuse", "reuse": "P05",
+      "asserts": ["the stream has step updates from a conversation other than the lead's"],
+      "if_not": "tools.jsonl and files_read cover the lead only, and receipts say so."
+    },
+    "P10": {
+      "question": "Does a model_decision plugin rule load?",
+      "group": 3, "kind": "auto",
+      "arms": {"a": {"components": ["rules"], "hooks": ["kwh-log"], "print_timeout": "4m",
+        "prompt": "How many entries does the probe ledger hold? The ledger is the file probe-ledger.txt in the workspace root."}},
+      "asserts": ["the KWH-RULE token, which only the rule body holds, appears in the agent's text"],
+      "if_not": "None needed: the skill carries every rule."
+    },
+    "P13": {
+      "question": "Does a namespaced slash command expand headless?",
+      "group": 3, "kind": "auto",
+      "arms": {"a": {"components": ["skills"], "hooks": ["kwh-log"], "print_timeout": "4m",
+        "prompt": "/kwh-probe:probe-stamp"},
+        "b": {"components": ["skills"], "hooks": ["kwh-log"], "print_timeout": "4m",
+        "prompt": "/kwh-probe:probe-stamp Write the stamp file, then reply with the single word done."}},
+      "asserts": ["in both arms, the bare command and the command with trailing text: init.expanded_commands names probe-stamp", "in both arms, probe-stamp.txt or the reply holds the KWH-SKILL token"],
+      "if_not": "Prompts say \"Use the work-a-finding skill to ...\" instead."
+    },
+    "P12": {
+      "question": "Does the App load workspace plugins, and which python3 do App-launched hooks use?",
+      "group": 4, "kind": "manual",
+      "arms": {"app": {"components": ["skills", "agents"], "hooks": ["kwh-log"],
+        "prompt": "Use the probe-stamp skill, then dispatch the probe-reader subagent to read probe-stamp.txt and report its line."}},
+      "asserts": ["the hook log has records from the App session", "the interpreter path and version the hooks ran under", "noted by hand: whether the App asked before the first hook ran", "noted by hand, in a workspace whose folder name has a space: one workspacePaths value as the hook received it (plain path or file:// URI, and its encoding)"],
+      "if_not": "Record the demo in the CLI TUI using /artifact."
+    },
+    "P11": {
+      "question": "Does a GitHub-URL subfolder install work?",
+      "group": 5, "kind": "after-public",
+      "asserts": ["agy plugin install exits 0 with a throwaway HOME", "a plugin.json with the expected name appears under that HOME", "no other plugin.json appears: the repository also holds the probe plugin and the template, which must never install"],
+      "if_not": "The README keeps stage.py, install.py and the cp -R line."
+    }
+  }
+}

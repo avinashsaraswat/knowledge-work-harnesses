@@ -1,0 +1,32 @@
+{
+ "id": "fl-FS-cap-01",
+ "hook": "filing-desk-stop",
+ "desc": "Three refusals already: the stop check records the failure and says nothing",
+ "files_before": {
+  "Patterns/00 - Patterns Index.md": "@data/index-updated.md",
+  "Patterns/Alpha cover.md": "@data/note-merged.md",
+  "Patterns/Beta dip.md": "@data/note-beta.md",
+  "Sources/Interview one.md": "@data/source.md",
+  "Inbox/report.md": "@data/report.md",
+  "_Log.md": "@data/log.md",
+  ".desk/baseline.json": "@data/baseline.json"
+ },
+ "opt_in": "@data/optin.json",
+ "state": {
+  "lead": "conv-lead\n",
+  "stop-count": "3\n"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead"
+ },
+ "expect": {
+  "decision": "none"
+ },
+ "files_after": {
+  ".desk/state/stopcheck.json": true,
+  ".desk/state/stop-count": "3\n"
+ }
+}

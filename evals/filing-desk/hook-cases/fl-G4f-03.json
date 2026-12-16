@@ -1,0 +1,39 @@
+{
+ "id": "fl-G4f-03",
+ "hook": "filing-desk-gate",
+ "desc": "A log kept inside the section folder is still append-only: a truncating full write is refused",
+ "files_before": {
+  "Patterns/00 - Patterns Index.md": "@data/index.md",
+  "Patterns/Alpha cover.md": "@data/note.md",
+  "Patterns/Beta dip.md": "@data/note-beta.md",
+  "Sources/Interview one.md": "@data/source.md",
+  "Inbox/report.md": "@data/report.md",
+  "Patterns/Filing log.md": "@data/log.md"
+ },
+ "opt_in": {
+  "section": "Patterns",
+  "inbox": "Inbox/report.md",
+  "log": "Patterns/Filing log.md"
+ },
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/Patterns/Filing log.md",
+    "Content": "@data/log-dropped.md",
+    "Overwrite": true
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead"
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G4f"
+ }
+}

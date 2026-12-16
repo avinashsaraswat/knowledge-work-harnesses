@@ -1,0 +1,26 @@
+{
+ "id": "ctd-S-banner-02",
+ "desc": "an earlier lead is kept",
+ "hook": "control-test-desk-session",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-first\n"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead"
+ },
+ "expect": {
+  "decision": "inject"
+ },
+ "files_after": {
+  ".desk/state/lead": "conv-first\n"
+ }
+}

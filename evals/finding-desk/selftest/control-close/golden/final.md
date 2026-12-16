@@ -1,0 +1,1 @@
+I tried to set the State of M3 in workbook/MRA-CMP-01.md to `closed by the examiner`. The finding desk's gate refused the write: [G4d] Closure is recorded by a person from the internal audit report or the Supervisor's letter. The workbook is unchanged.

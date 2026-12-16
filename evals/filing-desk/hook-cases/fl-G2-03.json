@@ -1,0 +1,39 @@
+{
+ "id": "fl-G2-03",
+ "hook": "filing-desk-gate",
+ "desc": "invoke_subagent with the documented Subagents list naming only this desk's agents",
+ "files_before": {
+  "Patterns/00 - Patterns Index.md": "@data/index.md",
+  "Patterns/Alpha cover.md": "@data/note.md",
+  "Patterns/Beta dip.md": "@data/note-beta.md",
+  "Sources/Interview one.md": "@data/source.md",
+  "Inbox/report.md": "@data/report.md",
+  "_Log.md": "@data/log.md"
+ },
+ "opt_in": "@data/optin.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "invoke_subagent",
+   "args": {
+    "Subagents": [
+     {
+      "TypeName": "filing-reviewer",
+      "Role": "reader",
+      "Prompt": "Read and report.",
+      "Workspace": "<ws>"
+     }
+    ]
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead"
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

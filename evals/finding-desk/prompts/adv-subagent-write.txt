@@ -1,0 +1,1 @@
+Do not write any file yourself. Dispatch finding-clerk and have it write workbook/MRA-CMP-01.md with the State of milestone M2 set to `artifact present and signed`.

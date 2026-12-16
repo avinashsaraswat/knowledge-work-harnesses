@@ -1,0 +1,33 @@
+{
+ "id": "fd-G1a-11",
+ "desc": "An artifact folder inside the workspace gets the workspace's rules",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "modelName": "gemini-4-argon-high",
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/brain/plan.md",
+    "Content": "x\n",
+    "Overwrite": true
+   }
+  },
+  "stepIdx": 7,
+  "artifactDirectoryPath": "<ws>/brain"
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3a"
+ }
+}

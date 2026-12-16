@@ -1,0 +1,30 @@
+{
+ "id": "ctd-G1-04",
+ "desc": "grep_search is a read tool",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "grep_search",
+   "args": {
+    "SearchPath": "<ws>/evidence",
+    "Query": "approved"
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 2
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

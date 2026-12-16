@@ -1,0 +1,4 @@
+SYNTHETIC_MARKER,account,stmt_id,posted_utc,description,amount_usd
+SYNTHETIC,ACCT-OP-101,STMT-101-01,2026-09-10T14:05:00Z,Opening operating cash sweep,250000.00
+SYNTHETIC,ACCT-OP-101,STMT-101-02,2026-09-18T16:40:00Z,Vendor settlement batch,-40000.00
+SYNTHETIC,ACCT-OP-101,STMT-101-03,2026-09-30T21:15:00Z,Late incoming counterparty wire unrecorded in GL,12500.00

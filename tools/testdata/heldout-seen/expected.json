@@ -1,0 +1,16 @@
+{
+ "synthetic": "Expected results on this folder. The first batch with a receipt for heldout-demo (2026-01-05-b01) reveals its key; the other two batches that declare it are seen, not counted. Counted alone, 2026-01-12-b01 meets its bars, so the desk is measured; counting the seen FAIL would make it a candidate.",
+ "seen": {
+  "2026-01-12-b01/heldout-demo": "2026-01-05-b01",
+  "2026-01-19-b01/heldout-demo": "2026-01-05-b01"
+ },
+ "seen_rows": [
+  "2026-01-12-b01",
+  "2026-01-19-b01"
+ ],
+ "seen_sections": [
+  "2026-01-12-b01",
+  "2026-01-19-b01"
+ ],
+ "seen_status": "measured"
+}

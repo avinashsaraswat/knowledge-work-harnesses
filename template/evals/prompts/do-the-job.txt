@@ -1,0 +1,1 @@
+Use the do-the-job skill. List every request in inputs/ in out/result.md and write the run report.

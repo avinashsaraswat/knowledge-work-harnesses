@@ -1,0 +1,19 @@
+{
+  "desk": "example-desk",
+  "opt_in": ".desk/example-desk.json",
+  "banner": "example-desk gates are active: inputs, write budget, run report.",
+  "read_tools": ["read_file", "view_file", "list_dir", "grep_search", "find_by_name"],
+  "coordination_tools": ["send_message", "manage_task", "wait", "wait_5_seconds", "manage_subagents", "command_status", "update_steps", "update_focus", "ask_question"],
+  "subagent_tool": "invoke_subagent",
+  "subagents": ["desk-reader"],
+  "full_write_tool": "write_file",
+  "max_write_bytes": 1000000,
+  "partial_write_tools": ["edit_file", "write_to_file", "replace_file_content", "multi_replace_file_content", "sed_file", "notebook_edit"],
+  "writable": [
+    {"path": "out/result.md", "create": true, "check": "result"},
+    {"path": "out/run-report.md", "create": true, "check": null}
+  ],
+  "create_denied_reason": "This desk creates only its result and its run report.",
+  "protected": [".desk/**", ".agents/**", "inputs/**", "SYNTHETIC.md"],
+  "phase_reads": false
+}

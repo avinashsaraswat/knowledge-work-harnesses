@@ -1,0 +1,6 @@
+{
+  "name": "kwh-probe",
+  "displayName": "Probe kit",
+  "version": "0.1.0",
+  "description": "Behaviour probes for the desks in this repo: a name-only tool logger, a deny-all gate, a read-only agent, a Stop continue hook, and sleep and crash hooks. Every hook ships disabled. tools/probe.py switches hooks on in throwaway workspaces only."
+}

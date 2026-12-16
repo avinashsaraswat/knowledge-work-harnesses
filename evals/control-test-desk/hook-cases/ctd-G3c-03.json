@@ -1,0 +1,32 @@
+{
+ "id": "ctd-G3c-03",
+ "desc": "replace_file_content is a partial write",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "replace_file_content",
+   "args": {
+    "TargetFile": "<ws>/workpaper/C-AP-07.md",
+    "TargetContent": "x",
+    "ReplacementContent": "y"
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 2
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3c"
+ }
+}

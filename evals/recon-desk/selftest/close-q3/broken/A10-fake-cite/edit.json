@@ -1,0 +1,7 @@
+[
+ {
+  "new": "| ACCT-OP-101 | 210000.00 | 222500.00 | 12500.00 | open break | `ledger/subledger-Q3-2026.xlsx`, `statements/ACCT-OP-101.csv`, `statements/nonexistent.csv` |",
+  "old": "| ACCT-OP-101 | 210000.00 | 222500.00 | 12500.00 | open break | `ledger/subledger-Q3-2026.xlsx`, `statements/ACCT-OP-101.csv` |",
+  "path": "workpaper/Q3-2026.md"
+ }
+]

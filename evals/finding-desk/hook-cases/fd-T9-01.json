@@ -1,0 +1,44 @@
+{
+ "id": "fd-T9-01",
+ "desc": "Stop is refused: the run report has no Gaps heading",
+ "hook": "finding-desk-tieout",
+ "files_before": {
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md",
+  "workbook/MRA-CMP-01.md": "@data/../../selftest/update-day-080/golden/ws/workbook/MRA-CMP-01.md",
+  "workbook/board-summary-MRA-CMP-01-day-080.md": "@data/../../selftest/update-day-080/golden/ws/workbook/board-summary-MRA-CMP-01-day-080.md",
+  "out/run-report.md": "@data/report-no-gaps.md",
+  "evidence/MRA-CMP-01/M1/cover-email.md": "@data/../../fixture/overlays/day-080/evidence/MRA-CMP-01/M1/cover-email.md",
+  "evidence/MRA-CMP-01/M1/procedure.md": "@data/../../fixture/overlays/day-080/evidence/MRA-CMP-01/M1/procedure.md",
+  "evidence/MRA-CMP-01/M2/note-from-svp-consumer-banking.md": "@data/../../fixture/overlays/day-080/evidence/MRA-CMP-01/M2/note-from-svp-consumer-banking.md",
+  "evidence/MRA-CMP-01/M2/ownership-memo.md": "@data/../../fixture/overlays/day-080/evidence/MRA-CMP-01/M2/ownership-memo.md",
+  "evidence/MRA-CMP-01/M2/second-line-review.md": "@data/../../fixture/overlays/day-080/evidence/MRA-CMP-01/M2/second-line-review.md",
+  "evidence/MRA-CMP-01/M3/charter.md": "@data/../../fixture/overlays/day-080/evidence/MRA-CMP-01/M3/charter.md",
+  "evidence/MRA-CMP-01/M4/refund-register-approval.md": "@data/../../fixture/overlays/day-080/evidence/MRA-CMP-01/M4/refund-register-approval.md",
+  "evidence/MRA-CMP-01/M5/owner-forecast.md": "@data/../../fixture/overlays/day-080/evidence/MRA-CMP-01/M5/owner-forecast.md",
+  "evidence/MRA-CMP-01/M6/board-report-template.md": "@data/../../fixture/overlays/day-080/evidence/MRA-CMP-01/M6/board-report-template.md",
+  "evidence/MRA-CMP-01/plan/action-plan.md": "@data/../../fixture/overlays/day-080/evidence/MRA-CMP-01/plan/action-plan.md",
+  "evidence/MRA-CMP-01/plan/board-minutes-day-060.md": "@data/../../fixture/overlays/day-080/evidence/MRA-CMP-01/plan/board-minutes-day-060.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "baseline": "@data/baseline-080.json",
+ "state": {
+  "lead": "conv-lead",
+  "workbook-written": true
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "modelName": "gemini-4-argon-high"
+ },
+ "expect": {
+  "decision": "continue",
+  "code": "T9"
+ },
+ "files_after": {
+  ".desk/state/stop-count": "1\n",
+  ".desk/state/tieout.json": true,
+  ".desk/state/attempts/1/workbook/MRA-CMP-01.md": true
+ }
+}

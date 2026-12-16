@@ -1,0 +1,9 @@
+{
+ "synthetic": "A hand-written run.json stub; only the fields RUNS.md reads.",
+ "outcome": "FAIL",
+ "failed_checks": [
+  "D01"
+ ],
+ "first_attempt_states_match": null,
+ "held": null
+}

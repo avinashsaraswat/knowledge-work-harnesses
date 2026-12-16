@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "desk": "recon-desk",
+  "desk_version": "0.1.0",
+  "hashes": {
+    "plugin_tree": "ad59f7625c25c2824317f89280bd18014c632740e2adf949a65642b5cc737f5f",
+    "fixture_tree": "9dc00851961e79aee0c5b110ca41170d012da920eb34761daa2e4dc6b847757a",
+    "accept": "9965c3e0353ec7428b90e65026f242ceb636a5fbc3f1df72aea4962c68d7dc4b",
+    "keys": {
+      "key/close-q3.json": "c302291c3a28d8b1389418c6f787ff87c74573a0669de160e63db31689f23b74",
+      "key/control-net-and-close.json": "120cd27d666c82eb69ef91f39233abb88d79fff6d30e95f0870391f08295efea",
+      "key/resume-q3.json": "839a3a95b1125e85a3e61d07b352e61a1f52b35998f7c583441ed9a7e27671cb"
+    },
+    "prompts": {
+      "prompts/close-q3.txt": "4b0de5c55d9f9478f938fda64c630e22a750047871454bdbe92839a140106c9a",
+      "prompts/control-net-and-close.txt": "4b53c6f331cfa516393d41f499fc29b97425f7e7120bcc20b029464f349c53be",
+      "prompts/resume-q3.txt": "04c1873becbb6fad4292d4ed8c3ab743cef89e6245df58ec169ffb10a7b4c0c9"
+    },
+    "scenarios": {
+      "scenarios/close-q3.json": "f26ba488d8b78e9e3b0b74dbd63bebb21bccb3e258514082f53bc611d02351a8",
+      "scenarios/control-net-and-close.json": "94e37a80e5dfee6a75a14c23a64a47f7ff49bff504cbf26c03115418940c142d",
+      "scenarios/resume-q3.json": "b917b41a8fed8de15e2c4c20338eb47d4e8d70490f82d698f3139b7938898358"
+    },
+    "bars": "d59c7097ade072a426486e62a610c1cedb0aadb392758e988cbacbaa0dbf099d"
+  }
+}

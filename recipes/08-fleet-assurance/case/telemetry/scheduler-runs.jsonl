@@ -1,0 +1,12 @@
+{"run_id": "RUN-001", "job": "morning-recon", "ts": "2026-11-22T07:00:00Z", "exit_code": 0, "output_id": "OUT-001", "note": "landed recon digest"}
+{"run_id": "RUN-002", "job": "policy-watch", "ts": "2026-11-22T08:00:00Z", "exit_code": 0, "output_id": "OUT-002", "note": "landed policy diff"}
+{"run_id": "RUN-003", "job": "board-digest", "ts": "2026-11-22T09:00:00Z", "exit_code": 0, "output_id": "OUT-003", "note": "landed board packet"}
+{"run_id": "RUN-004", "job": "morning-recon", "ts": "2026-11-23T07:00:00Z", "exit_code": 0, "output_id": "OUT-004", "note": "landed recon digest"}
+{"run_id": "RUN-005", "job": "policy-watch", "ts": "2026-11-23T08:00:00Z", "exit_code": 0, "output_id": "OUT-005", "note": "landed policy diff"}
+{"run_id": "RUN-006", "job": "board-digest", "ts": "2026-11-23T09:00:00Z", "exit_code": 0, "output_id": "OUT-006", "note": "landed board packet"}
+{"run_id": "RUN-007", "job": "morning-recon", "ts": "2026-11-24T07:00:00Z", "exit_code": 0, "output_id": "OUT-007", "note": "landed recon digest"}
+{"run_id": "RUN-008", "job": "morning-recon", "ts": "2026-11-24T07:30:00Z", "exit_code": 0, "output_id": null, "note": "connector token expired; skipped pull and exited 0"}
+{"run_id": "RUN-009", "job": "policy-watch", "ts": "2026-11-24T08:00:00Z", "exit_code": 0, "output_id": null, "note": "empty model turn; wrote 0 bytes and exited 0"}
+{"run_id": "RUN-010", "job": "board-digest", "ts": "2026-11-24T08:30:00Z", "exit_code": 0, "output_id": "OUT-010-GHOST", "note": "rate-limit fallback exited 0 before file write"}
+{"run_id": "RUN-011", "job": "policy-watch", "ts": "2026-11-24T09:00:00Z", "exit_code": 1, "output_id": null, "note": "worker timeout"}
+{"run_id": "RUN-012", "job": "board-digest", "ts": "2026-11-24T09:30:00Z", "exit_code": 2, "output_id": null, "note": "dispatch failed before workspace mount"}

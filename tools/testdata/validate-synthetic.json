@@ -1,0 +1,15 @@
+{
+  "dir": "/example/checkout/plugins/finding-desk/",
+  "manifest": "plugin.json",
+  "name": "finding-desk",
+  "agentPluginsSpec": false,
+  "components": {
+    "agents": 3,
+    "hooks": 3,
+    "mcpServers": 0,
+    "rules": 1,
+    "sidecars": 0,
+    "skills": 1
+  },
+  "findings": []
+}

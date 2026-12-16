@@ -1,0 +1,28 @@
+{
+  "id": "ex-T3-01",
+  "desc": "A stop from a build that sends neither Stop field, with no run report: refused under T3",
+  "hook": "example-desk-stop",
+  "files_before": {
+    "inputs/request-2.md": "@data/request-2.md",
+    "out/result.md": "@data/result-good.md"
+  },
+  "opt_in": "@data/optin.json",
+  "baseline": "@data/baseline.json",
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead"
+  },
+  "expect": {
+    "decision": "continue",
+    "code": "T3"
+  },
+  "files_after": {
+    ".desk/state/stop-count": "1\n",
+    ".desk/state/stop-events.jsonl": true
+  }
+}

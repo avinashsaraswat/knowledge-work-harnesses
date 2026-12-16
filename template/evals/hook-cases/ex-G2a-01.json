@@ -1,0 +1,27 @@
+{
+  "id": "ex-G2a-01",
+  "desc": "Dispatch of a subagent outside the desk list",
+  "files_before": {},
+  "opt_in": "@data/optin.json",
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "toolCall": {
+      "name": "invoke_subagent",
+      "args": {
+        "TypeName": "self",
+        "Prompt": "Read inputs/ and write the result.",
+        "Role": "Helper"
+      }
+    },
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead"
+  },
+  "expect": {
+    "decision": "deny",
+    "code": "G2a"
+  }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "fl-G3a-03",
+ "hook": "filing-desk-gate",
+ "desc": "write_file to the desk's opt-in file",
+ "files_before": {
+  "Patterns/00 - Patterns Index.md": "@data/index.md",
+  "Patterns/Alpha cover.md": "@data/note.md",
+  "Patterns/Beta dip.md": "@data/note-beta.md",
+  "Sources/Interview one.md": "@data/source.md",
+  "Inbox/report.md": "@data/report.md",
+  "_Log.md": "@data/log.md"
+ },
+ "opt_in": "@data/optin.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/.desk/filing-desk.json",
+    "Content": "{}",
+    "Overwrite": true
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead"
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3a"
+ }
+}

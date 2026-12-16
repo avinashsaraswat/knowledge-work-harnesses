@@ -1,0 +1,9 @@
+{
+ "schema": 1,
+ "finding": "MRA-CMP-01",
+ "as_of_day": 80,
+ "manifest": {},
+ "person_set_rows": {
+  "M1": "| M1 (CA1) Complaint procedure adopted | Head of Complaints | day 50 proposed | The complaint procedure, signed by the Chief Operating Officer | Samples complaints received after adoption and checks each was recorded under the procedure | validated by internal audit, internal audit report IAR-07, day 76 |"
+ }
+}

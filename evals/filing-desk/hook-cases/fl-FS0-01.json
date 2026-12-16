@@ -1,0 +1,25 @@
+{
+ "id": "fl-FS0-01",
+ "hook": "filing-desk-stop",
+ "desc": "Foreign workspace: the stop check says nothing",
+ "files_before": {
+  "Patterns/00 - Patterns Index.md": "@data/index-updated.md",
+  "Patterns/Alpha cover.md": "@data/note-merged.md",
+  "Patterns/Beta dip.md": "@data/note-beta.md",
+  "Sources/Interview one.md": "@data/source.md",
+  "Inbox/report.md": "@data/report.md",
+  "_Log.md": "@data/log-appended.md",
+  ".desk/baseline.json": "@data/baseline.json",
+  "Patterns/Missing approval.md": "@data/stub.md"
+ },
+ "state": {},
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead"
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

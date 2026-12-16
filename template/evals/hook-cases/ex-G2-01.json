@@ -1,0 +1,26 @@
+{
+  "id": "ex-G2-01",
+  "desc": "Dispatch of the desk's own reader gets no output",
+  "files_before": {},
+  "opt_in": "@data/optin.json",
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "toolCall": {
+      "name": "invoke_subagent",
+      "args": {
+        "TypeName": "desk-reader",
+        "Prompt": "Read <ws>/inputs/ and return one line per file.",
+        "Role": "Reader"
+      }
+    },
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead"
+  },
+  "expect": {
+    "decision": "none"
+  }
+}

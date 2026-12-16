@@ -1,0 +1,31 @@
+{
+ "id": "ctd-G4c-ok-01",
+ "desc": "a delegation's effective date is not a conclusion",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/workpaper/C-AP-07.md",
+    "Content": "@data/wp-dated.md",
+    "Overwrite": true
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 4
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

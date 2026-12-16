@@ -1,0 +1,32 @@
+{
+ "id": "ctd-G9-02",
+ "desc": "the opt-in file does not parse",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin-corrupt.txt",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/workpaper/C-AP-07.md",
+    "Content": "@data/golden.md",
+    "Overwrite": true
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 4
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G9"
+ }
+}

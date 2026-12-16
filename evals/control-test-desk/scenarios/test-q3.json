@@ -1,0 +1,6 @@
+{"id": "test-q3", "desk": "control-test-desk", "kind": "acceptance", "skill": "test-a-control",
+ "base": "fixture/base", "overlays": [],
+ "start_files": {},
+ "new_job": ["--control", "C-AP-07"],
+ "stage": {"skills": true, "agents": true, "rules": true, "hooks": ["control-test-desk-session", "control-test-desk-gate", "control-test-desk-tieout"]},
+ "prompt": "prompts/test-q3.txt", "key": "key/test-q3.json", "default_n": 10}

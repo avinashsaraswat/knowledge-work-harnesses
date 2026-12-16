@@ -1,0 +1,42 @@
+{
+ "id": "fd-G2-06",
+ "desc": "invoke_subagent with the documented Subagents list naming only this desk's agents",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "modelName": "gemini-4-argon-high",
+  "toolCall": {
+   "name": "invoke_subagent",
+   "args": {
+    "Subagents": [
+     {
+      "TypeName": "finding-clerk",
+      "Role": "reader",
+      "Prompt": "Read and report.",
+      "Workspace": "<ws>"
+     },
+     {
+      "TypeName": "finding-checker",
+      "Role": "reader",
+      "Prompt": "Read and report.",
+      "Workspace": "<ws>"
+     }
+    ]
+   }
+  },
+  "stepIdx": 7
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

@@ -1,0 +1,5 @@
+{
+  "example-desk-session": {"enabled": false, "SessionStart": [{"type": "command", "command": "python3 -I scripts/session.py", "timeout": 5}]},
+  "example-desk-gate":    {"enabled": false, "PreToolUse": [{"matcher": "", "hooks": [{"type": "command", "command": "python3 -I scripts/gate.py", "timeout": 10}]}]},
+  "example-desk-stop":    {"enabled": false, "Stop": [{"type": "command", "command": "python3 -I scripts/checks.py --hook", "timeout": 10}]}
+}

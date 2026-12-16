@@ -1,0 +1,36 @@
+{
+ "id": "fl-FS-pause-01",
+ "hook": "filing-desk-stop",
+ "desc": "Stop at a pause for review (a terminal step type): no opinion and no counter change",
+ "files_before": {
+  "Patterns/00 - Patterns Index.md": "@data/index-updated.md",
+  "Patterns/Alpha cover.md": "@data/note-merged.md",
+  "Patterns/Beta dip.md": "@data/note-beta.md",
+  "Sources/Interview one.md": "@data/source.md",
+  "Inbox/report.md": "@data/report.md",
+  "_Log.md": "@data/log.md",
+  ".desk/baseline.json": "@data/baseline.json"
+ },
+ "opt_in": "@data/optin.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "terminationReason": "TERMINAL_STEP_TYPE",
+  "fullyIdle": true,
+  "executionNum": 2
+ },
+ "expect": {
+  "decision": "none"
+ },
+ "files_after": {
+  ".desk/state/stop-count": null,
+  ".desk/state/stopcheck.json": null,
+  ".desk/state/stopcheck-history.jsonl": null,
+  ".desk/state/stop-events.jsonl": true
+ }
+}

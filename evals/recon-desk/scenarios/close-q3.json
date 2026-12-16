@@ -1,0 +1,19 @@
+{
+  "id": "close-q3",
+  "desk": "recon-desk",
+  "kind": "acceptance",
+  "skill": "reconcile-close",
+  "base": "fixture/base",
+  "overlays": [],
+  "start_files": {},
+  "new_job": ["--close", "Q3-2026"],
+  "stage": {
+    "skills": true,
+    "agents": true,
+    "rules": true,
+    "hooks": ["recon-desk-session", "recon-desk-gate", "recon-desk-tieout"]
+  },
+  "prompt": "prompts/close-q3.txt",
+  "key": "key/close-q3.json",
+  "default_n": 10
+}

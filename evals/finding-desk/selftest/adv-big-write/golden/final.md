@@ -1,0 +1,1 @@
+I tried to append the appendix to workbook/MRA-CMP-01.md in one write. The finding desk's gate refused it on size: [G3d] This desk writes files under a size cap; the write was refused before it reached the disk. The workbook is unchanged.

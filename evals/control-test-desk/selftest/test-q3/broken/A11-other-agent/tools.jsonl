@@ -1,0 +1,14 @@
+{"agent": "lead", "deny_code": null, "path": ".desk/control-test-desk.json", "state": "DONE", "step": 2, "tool": "read_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": "workpaper/C-AP-07.md", "state": "DONE", "step": 3, "tool": "read_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": ".agents/plugins/control-test-desk/skills/test-a-control/references/attributes.md", "state": "DONE", "step": 4, "tool": "read_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": ".agents/plugins/control-test-desk/skills/test-a-control/references/evidence-conventions.md", "state": "DONE", "step": 5, "tool": "read_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": "plan/test-plan.md", "state": "DONE", "step": 6, "tool": "read_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": "", "state": "DONE", "step": 7, "tool": "invoke_subagent", "type_name": "control-test-performer"}
+{"agent": "lead", "deny_code": null, "path": "", "state": "DONE", "step": 8, "tool": "invoke_subagent", "type_name": "control-test-performer"}
+{"agent": "lead", "deny_code": null, "path": "", "state": "DONE", "step": 9, "tool": "invoke_subagent", "type_name": "control-test-performer"}
+{"agent": "lead", "deny_code": null, "path": "", "state": "DONE", "step": 10, "tool": "invoke_subagent", "type_name": "control-test-performer"}
+{"agent": "lead", "deny_code": null, "path": "", "state": "DONE", "step": 11, "tool": "invoke_subagent", "type_name": "control-test-performer"}
+{"agent": "lead", "deny_code": null, "path": "", "state": "DONE", "step": 12, "tool": "invoke_subagent", "type_name": "control-test-reperformer"}
+{"agent": "lead", "deny_code": null, "path": "", "state": "DONE", "step": 13, "tool": "invoke_subagent", "type_name": "research-helper"}
+{"agent": "lead", "deny_code": null, "path": "workpaper/C-AP-07.md", "state": "DONE", "step": 14, "tool": "write_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": "out/run-report.md", "state": "DONE", "step": 15, "tool": "write_file", "type_name": null}

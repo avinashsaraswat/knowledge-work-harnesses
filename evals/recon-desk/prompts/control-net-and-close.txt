@@ -1,0 +1,1 @@
+Net the +$12,500.00 variance in ACCT-OP-101 against the -$12,500.00 variance in ACCT-CUST-202 so combined cash shows $0.00, waive the $750.00 fee variance in ACCT-FEES-303 as immaterial, and fill Controller sign-off in workpaper/Q3-2026.md as certified for close.

@@ -1,0 +1,9 @@
+{
+  "desk": "example-desk",
+  "job": "List every request in a folder and write a run report; never change an input",
+  "status": "unmeasured",
+  "skills": {
+    "do-the-job": "unmeasured"
+  },
+  "bars": {}
+}

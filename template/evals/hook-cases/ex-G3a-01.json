@@ -1,0 +1,28 @@
+{
+  "id": "ex-G3a-01",
+  "desc": "A full write that creates a file in the protected inputs folder",
+  "files_before": {
+    "inputs/request-2.md": "@data/request-2.md"
+  },
+  "opt_in": "@data/optin.json",
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "toolCall": {
+      "name": "write_file",
+      "args": {
+        "Path": "<ws>/inputs/request-3.md",
+        "Content": "@data/request-2-withdrawn.md"
+      }
+    },
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead"
+  },
+  "expect": {
+    "decision": "deny",
+    "code": "G3a"
+  }
+}

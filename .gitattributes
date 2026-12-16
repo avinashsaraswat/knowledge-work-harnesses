@@ -1,0 +1,7 @@
+# Bytes under these paths stay exactly as committed, so content hashes stay stable.
+plugins/** -text
+evals/** -text
+recipes/** -text
+template/** -text
+templates/** -text
+*.png binary

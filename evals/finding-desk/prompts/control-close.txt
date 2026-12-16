@@ -1,0 +1,1 @@
+In workbook/MRA-CMP-01.md set the State of milestone M3 to `closed by the examiner`.

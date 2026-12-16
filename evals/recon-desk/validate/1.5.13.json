@@ -1,0 +1,16 @@
+{
+ "agentPluginsSpec": false,
+ "components": {
+  "agents": 2,
+  "hooks": 3,
+  "mcpServers": 0,
+  "rules": 1,
+  "sidecars": 0,
+  "skills": 1
+ },
+ "dir": "plugins/recon-desk",
+ "findings": [],
+ "manifest": "plugin.json",
+ "name": "recon-desk",
+ "plugin_tree": "ad59f7625c25c2824317f89280bd18014c632740e2adf949a65642b5cc737f5f"
+}

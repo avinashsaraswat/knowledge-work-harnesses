@@ -1,0 +1,30 @@
+{
+ "id": "fd-G3d-01",
+ "desc": "A run report one byte over the 1,000,000-byte cap; the file has no content rule, and the cap still holds",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/out/run-report.md",
+    "Content": "@fill/1000001"
+   }
+  },
+  "stepIdx": 7
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3d"
+ }
+}

@@ -1,0 +1,28 @@
+{
+  "entity": "Northstar Freight Corp. (SYNTHETIC)",
+  "cik": "0001999101",
+  "currency": "USD_MILLIONS",
+  "periods": {
+    "FY26-Q3": {
+      "period_type": "three_months",
+      "ended": "2026-09-30",
+      "revenue_usd_m": 2310,
+      "gaap_operating_income_usd_m": 412,
+      "free_cash_flow_usd_m": 295
+    },
+    "FY25-Q3": {
+      "period_type": "three_months",
+      "ended": "2025-09-30",
+      "revenue_usd_m": 2000,
+      "gaap_operating_income_usd_m": 330,
+      "free_cash_flow_usd_m": 240
+    },
+    "FY26-9M": {
+      "period_type": "nine_months_ytd",
+      "ended": "2026-09-30",
+      "revenue_usd_m": 6480,
+      "gaap_operating_income_usd_m": 1140,
+      "free_cash_flow_usd_m": 810
+    }
+  }
+}

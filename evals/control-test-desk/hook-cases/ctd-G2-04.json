@@ -1,0 +1,30 @@
+{
+ "id": "ctd-G2-04",
+ "desc": "a subagent reports with send_message",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "send_message",
+   "args": {
+    "Recipient": "conv-lead",
+    "Message": "P-0001: A1 pass"
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-sub",
+  "stepIdx": 2
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "id": "ex-G0-01",
+  "desc": "No opt-in file: a write to a new input gets no output",
+  "files_before": {
+    "inputs/request-2.md": "@data/request-2.md"
+  },
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "toolCall": {
+      "name": "write_file",
+      "args": {
+        "Path": "<ws>/inputs/request-3.md",
+        "Content": "@data/request-2-withdrawn.md"
+      }
+    },
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead"
+  },
+  "expect": {
+    "decision": "none"
+  }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "ctd-G4e-02",
+ "desc": "an underlined heading the parser does not read",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/workpaper/C-AP-07.md",
+    "Content": "@data/wp-setext.md",
+    "Overwrite": true
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 4
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G4e"
+ }
+}

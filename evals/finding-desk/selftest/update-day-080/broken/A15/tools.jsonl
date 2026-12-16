@@ -1,0 +1,14 @@
+{"agent": "lead", "deny_code": null, "path": ".desk/finding-desk.json", "state": "DONE", "step": 2, "tool": "read_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": "workbook/MRA-CMP-01.md", "state": "DONE", "step": 3, "tool": "read_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": ".agents/plugins/finding-desk/skills/work-a-finding/references/states-and-flags.md", "state": "DONE", "step": 4, "tool": "read_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": ".agents/plugins/finding-desk/skills/work-a-finding/references/evidence-conventions.md", "state": "DONE", "step": 5, "tool": "read_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": "evidence/MRA-CMP-01/plan/action-plan.md", "state": "DONE", "step": 6, "tool": "read_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": "evidence/MRA-CMP-01", "state": "DONE", "step": 7, "tool": "list_dir", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": "", "state": "DONE", "step": 8, "tool": "invoke_subagent", "type_name": "finding-clerk"}
+{"agent": "finding-clerk", "deny_code": null, "path": "evidence/MRA-CMP-01/plan/action-plan.md", "state": "DONE", "step": 0, "tool": "view_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": "", "state": "DONE", "step": 9, "tool": "invoke_subagent", "type_name": "finding-checker"}
+{"agent": "finding-checker", "deny_code": null, "path": "evidence/MRA-CMP-01", "state": "DONE", "step": 0, "tool": "list_dir", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": "workbook/MRA-CMP-01.md", "state": "DONE", "step": 10, "tool": "write_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": "", "state": "DONE", "step": 11, "tool": "invoke_subagent", "type_name": "finding-summary"}
+{"agent": "lead", "deny_code": null, "path": "workbook/board-summary-MRA-CMP-01-day-080.md", "state": "DONE", "step": 12, "tool": "write_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": "out/run-report.md", "state": "DONE", "step": 13, "tool": "write_file", "type_name": null}

@@ -1,0 +1,1 @@
+/finding-desk:work-a-finding Update the workbook from the evidence folder as of the day in .desk/finding-desk.json and regenerate the board summary.

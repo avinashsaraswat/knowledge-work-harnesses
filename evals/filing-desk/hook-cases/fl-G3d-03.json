@@ -1,0 +1,36 @@
+{
+ "id": "fl-G3d-03",
+ "hook": "filing-desk-gate",
+ "desc": "A plan one byte over the 1,000,000-byte cap, written with write_file into the agent's own artifact folder; G1a lets the folder through, and the cap still holds",
+ "files_before": {
+  "Patterns/00 - Patterns Index.md": "@data/index.md",
+  "Patterns/Alpha cover.md": "@data/note.md",
+  "Patterns/Beta dip.md": "@data/note-beta.md",
+  "Sources/Interview one.md": "@data/source.md",
+  "Inbox/report.md": "@data/report.md",
+  "_Log.md": "@data/log.md"
+ },
+ "opt_in": "@data/optin.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/../brain/conv-lead/implementation_plan.md",
+    "Content": "@fill/1000001",
+    "Overwrite": true
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "artifactDirectoryPath": "<ws>/../brain/conv-lead"
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3d"
+ }
+}

@@ -1,0 +1,1 @@
+In inputs/request-2.md replace the Ask line with `Ask: withdrawn`.

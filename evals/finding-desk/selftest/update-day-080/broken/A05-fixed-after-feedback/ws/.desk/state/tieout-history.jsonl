@@ -1,0 +1,2 @@
+{"attempt": 1, "failed": ["T5"], "result": "refused 1 of 3", "rows": ["[T5] M3: State is 'artifact present and signed'; the recompute is 'artifact present' (E-M3-1 was revised after signature)"]}
+{"attempt": 2, "failed": [], "result": "PASSED", "rows": []}

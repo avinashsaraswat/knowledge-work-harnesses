@@ -1,0 +1,25 @@
+{
+  "desk": "recon-desk",
+  "opt_in": ".desk/recon-desk.json",
+  "banner": "recon-desk gates are active: Office inputs, no-netting tie-out, rulings lock, Controller sign-off.",
+  "lead_writes_only": true,
+  "read_tools": ["read_file", "view_file", "list_dir", "grep_search", "find_by_name"],
+  "coordination_tools": ["send_message", "manage_task", "wait", "wait_5_seconds", "manage_subagents", "command_status", "update_steps", "update_focus", "ask_question"],
+  "subagent_tool": "invoke_subagent",
+  "subagents": ["recon-preparer", "recon-reperformer"],
+  "full_write_tool": "write_file",
+  "max_write_bytes": 1000000,
+  "partial_write_tools": ["edit_file", "write_to_file", "replace_file_content", "multi_replace_file_content", "sed_file", "notebook_edit"],
+  "writable": [
+    {"path": "workpaper/{close}.md", "create": false, "check": "workpaper"},
+    {"path": "out/run-report.md", "create": true, "check": "report"}
+  ],
+  "create_denied_reason": "A person opens the close workpaper and rulings file with new_job.py.",
+  "scope_reason": "This desk writes only the close workpaper and the run report; rulings.md and all inputs belong to people.",
+  "protected": [".desk/**", ".agents/**", "plan/**", "inputs/**", "ledger/**", "statements/**", "policy/**", "deck/**", "workpaper/rulings.md", "SYNTHETIC.md"],
+  "phase_reads": false,
+  "phase_marker": "workpaper-written",
+  "phase_before": "workpaper",
+  "phase_after": "statements",
+  "phase_reason": "Only the lead reads the workpaper, and after it is written only the lead reads the inputs."
+}

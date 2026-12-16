@@ -1,0 +1,37 @@
+{
+  "adversarial-critic-session": {
+    "enabled": false,
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 -I scripts/session.py",
+        "timeout": 5
+      }
+    ]
+  },
+  "adversarial-critic-gate": {
+    "enabled": false,
+    "PreToolUse": [
+      {
+        "matcher": "",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I scripts/critic_gate.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  },
+  "adversarial-critic-stop": {
+    "enabled": false,
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 -I scripts/prose_stop.py",
+        "timeout": 10
+      }
+    ]
+  }
+}

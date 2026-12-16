@@ -1,0 +1,32 @@
+{
+ "id": "ctd-G3d-01",
+ "desc": "a run report one byte over the 1,000,000-byte cap, refused before the desk's rules",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/out/run-report.md",
+    "Content": "@fill/1000001",
+    "Overwrite": true
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 4
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3d"
+ }
+}

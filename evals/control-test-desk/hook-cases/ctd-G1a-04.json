@@ -1,0 +1,32 @@
+{
+ "id": "ctd-G1a-04",
+ "desc": "no artifact folder in the payload: a write outside the workspace is refused",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/../brain/conv-lead/plan.md",
+    "Content": "# Plan\n",
+    "Overwrite": true
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 4
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3"
+ }
+}

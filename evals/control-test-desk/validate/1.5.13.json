@@ -1,0 +1,16 @@
+{
+ "agentPluginsSpec": false,
+ "components": {
+  "agents": 2,
+  "hooks": 3,
+  "mcpServers": 0,
+  "rules": 1,
+  "sidecars": 0,
+  "skills": 1
+ },
+ "dir": "plugins/control-test-desk",
+ "findings": [],
+ "manifest": "plugin.json",
+ "name": "control-test-desk",
+ "plugin_tree": "2c69728ea708749ea9545d3d43980465a9a03fb9685df97da465914c83d3b2cd"
+}

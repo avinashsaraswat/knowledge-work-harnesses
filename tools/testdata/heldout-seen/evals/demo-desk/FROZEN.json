@@ -1,0 +1,5 @@
+{
+ "hashes": {
+  "synthetic": "same hashes in FROZEN.json and every declaration, so each batch is on the current hashes"
+ }
+}

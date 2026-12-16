@@ -1,0 +1,25 @@
+{
+ "id": "fd-T0-01",
+ "desc": "Stop outside an opted-in workspace says nothing",
+ "hook": "finding-desk-tieout",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "state": {
+  "workbook-written": true
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "modelName": "gemini-4-argon-high"
+ },
+ "expect": {
+  "decision": "none"
+ },
+ "files_after": {
+  ".desk/state/attempts": null
+ }
+}

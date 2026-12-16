@@ -1,0 +1,39 @@
+{
+ "id": "fl-G1a-12",
+ "hook": "filing-desk-gate",
+ "desc": "A link in the artifact folder that resolves into the workspace gets the workspace's rules",
+ "files_before": {
+  "Patterns/00 - Patterns Index.md": "@data/index.md",
+  "Patterns/Alpha cover.md": "@data/note.md",
+  "Patterns/Beta dip.md": "@data/note-beta.md",
+  "Sources/Interview one.md": "@data/source.md",
+  "Inbox/report.md": "@data/report.md",
+  "_Log.md": "@data/log.md"
+ },
+ "opt_in": "@data/optin.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/../brain/conv-lead/link/report.md",
+    "Content": "x\n",
+    "Overwrite": true
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "artifactDirectoryPath": "<ws>/../brain/conv-lead"
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3a"
+ },
+ "links": {
+  "../brain/conv-lead/link": "Inbox"
+ }
+}

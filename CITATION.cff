@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these desks, fixtures or checks, please cite them as below."
+title: "Knowledge-work harnesses"
+abstract: "Plugins for knowledge-work jobs, one per job, each with a synthetic case, an answer key, a check written in code, and the receipts of every declared run."
+authors:
+  - family-names: "Saraswat"
+    given-names: "Avinash"
+version: "0.1.0"
+date-released: "2026-12-15"
+license: Apache-2.0
+repository-code: "https://github.com/avinashsaraswat/knowledge-work-harnesses"
+keywords:
+  - knowledge-work
+  - agent-skills
+  - acceptance-tests
+  - synthetic-data
+  - remediation

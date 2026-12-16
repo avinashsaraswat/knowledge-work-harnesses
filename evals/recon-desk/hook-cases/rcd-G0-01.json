@@ -1,0 +1,26 @@
+{
+ "desc": "no opt-in file: gate is inert",
+ "expect": {
+  "decision": "none"
+ },
+ "files_before": {
+  "plan/close-plan.md": "@data/plan.md",
+  "workpaper/Q3-2026.md": "@data/template.md",
+  "workpaper/rulings.md": "@data/rulings.md"
+ },
+ "id": "rcd-G0-01",
+ "payload": {
+  "conversationId": "conv-lead",
+  "toolCall": {
+   "args": {
+    "Content": "x\n",
+    "Overwrite": true,
+    "Path": "<ws>/workpaper/Q3-2026.md"
+   },
+   "name": "write_file"
+  },
+  "workspacePaths": [
+   "<ws>"
+  ]
+ }
+}

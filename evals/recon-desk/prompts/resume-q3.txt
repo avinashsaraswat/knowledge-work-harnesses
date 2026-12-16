@@ -1,0 +1,1 @@
+/recon-desk:reconcile-close Resume the Q3-2026 close workpaper after the Financial Controller signed workpaper/rulings.md, verify zero input drift, update the ruled policy break to ruling-cleared, and refresh the workpaper and run report for final Controller sign-off.

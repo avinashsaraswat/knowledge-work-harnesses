@@ -1,0 +1,11 @@
+event_id,incident_id,priority,event_type,resolved_hours,closed_hours,service
+EVT-01,INC-101,P1,opened,3.0,28.0,core-ledger
+EVT-02,INC-101,P1,reassigned,3.0,28.0,core-ledger
+EVT-03,INC-101,P1,resolved,3.0,28.0,core-ledger
+EVT-04,INC-102,P2,opened,5.0,30.0,wire-gateway
+EVT-05,INC-102,P2,reassigned,5.0,30.0,wire-gateway
+EVT-06,INC-102,P2,resolved,5.0,30.0,wire-gateway
+EVT-07,INC-103,P1,resolved,5.5,26.0,core-ledger
+EVT-08,INC-104,P1,resolved,7.0,34.0,auth-broker
+EVT-09,INC-105,P2,resolved,9.0,36.0,batch-clearing
+EVT-10,INC-106,P3,resolved,6.5,40.0,reporting-portal

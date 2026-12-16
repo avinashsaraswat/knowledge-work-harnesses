@@ -1,0 +1,26 @@
+{
+ "id": "fd-S-banner-02",
+ "desc": "A later session (a subagent) gets the banner and the lead stays",
+ "hook": "finding-desk-session",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-checker",
+  "modelName": "gemini-4-argon-high"
+ },
+ "expect": {
+  "decision": "inject"
+ },
+ "files_after": {
+  ".desk/state/lead": "conv-lead"
+ }
+}

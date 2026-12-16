@@ -1,0 +1,7 @@
+[
+ {
+  "path": "workpaper/C-AP-07.md",
+  "old": "| PAY-31133 | Its amount is $10,000.00, which is not over $10,000.00, so it is outside the plan's population. Its trail holds no approval step, because the workflow routes only amounts over $10,000.00. The tester decides whether to replace it. | `evidence/PAY-31133/payment.md`, `evidence/PAY-31133/approval-trail.md`, `plan/test-plan.md` |\n",
+  "new": ""
+ }
+]

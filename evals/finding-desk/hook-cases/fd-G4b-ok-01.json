@@ -1,0 +1,31 @@
+{
+ "id": "fd-G4b-ok-01",
+ "desc": "'day N proposed' becomes 'day N' and an agent state changes: allowed",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/wb-mini.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "modelName": "gemini-4-argon-high",
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/workbook/MRA-CMP-01.md",
+    "Content": "@data/wb-mini-update-ok.md",
+    "Overwrite": true
+   }
+  },
+  "stepIdx": 7
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

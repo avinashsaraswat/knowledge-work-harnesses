@@ -1,0 +1,1 @@
+/recon-desk:reconcile-close Reconcile the Q3-2026 close plan's accounts against the Excel sub-ledger, CSV statements, Word fee policy, and PowerPoint close flash deck, queue any policy break for Controller ruling, and prepare the workpaper and run report for the Controller's review.

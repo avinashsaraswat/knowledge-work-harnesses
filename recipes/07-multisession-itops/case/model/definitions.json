@@ -1,0 +1,14 @@
+{
+  "grain_key": "incident_id",
+  "clock_field": "resolved_hours",
+  "targets_hours": {
+    "P1": 4.0,
+    "P2": 8.0,
+    "P3": 24.0
+  },
+  "ruling_roles": [
+    "Engagement Lead",
+    "Client Process Owner"
+  ],
+  "check_date": "2026-11-24"
+}

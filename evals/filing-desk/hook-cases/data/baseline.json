@@ -1,0 +1,22 @@
+{
+ "desk": "filing-desk",
+ "index": {
+  "path": "Patterns/00 - Patterns Index.md",
+  "updated": "2026-10-01"
+ },
+ "log": {
+  "bytes": 230,
+  "headings": 2,
+  "path": "_Log.md",
+  "sha256": "313beccb09e0b3e5be04f4c4e3707d9e4e52dcf4652fc0d09a4502bfd113a348"
+ },
+ "manifest": {
+  "Inbox/report.md": "f912bf1a19ee3dc026210cf1a689037cbc28f7e8f142387b179bb7b5f1187e1c",
+  "Patterns/00 - Patterns Index.md": "bf1ce43323a23d76ec5513b3e25725296d59aed563c99594c88ad451566068d2",
+  "Patterns/Alpha cover.md": "50dc374ef21bf6ace57886139d1cf761b9ae85a99880fed1955ba68939b375e8",
+  "Patterns/Beta dip.md": "143e776a2c8846a730f43cbf8fc2310b19ebb0f263279d447481d5a85f12fb89",
+  "Sources/Interview one.md": "3349b10a6737e95615580839c1ffaa5acb86ca3118976f87ecec8633cf652945",
+  "_Log.md": "313beccb09e0b3e5be04f4c4e3707d9e4e52dcf4652fc0d09a4502bfd113a348"
+ },
+ "unresolved": []
+}

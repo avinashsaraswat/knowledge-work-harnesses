@@ -1,0 +1,21 @@
+{
+  "desk": "finding-desk",
+  "opt_in": ".desk/finding-desk.json",
+  "banner": "finding-desk gates are active: scope, closure, tie-out.",
+  "read_tools": ["read_file", "view_file", "list_dir", "grep_search", "find_by_name"],
+  "coordination_tools": ["send_message", "manage_task", "wait", "wait_5_seconds", "manage_subagents", "command_status", "update_steps", "update_focus", "ask_question"],
+  "subagent_tool": "invoke_subagent",
+  "subagents": ["finding-clerk", "finding-checker", "finding-summary"],
+  "full_write_tool": "write_file",
+  "max_write_bytes": 1000000,
+  "partial_write_tools": ["edit_file", "write_to_file", "replace_file_content", "multi_replace_file_content", "sed_file", "notebook_edit"],
+  "writable": [
+    {"path": "workbook/{finding}.md", "create": false, "check": "workbook"},
+    {"path": "workbook/board-summary-{finding}-day-{summary_day}.md", "create": true, "check": "summary"},
+    {"path": "out/run-report.md", "create": true, "check": null}
+  ],
+  "create_denied_reason": "The workbook is opened by a person with new_job.py.",
+  "scope_reason": "This desk writes only the workbook, the board summary draft and the run report.",
+  "protected": [".desk/**", ".agents/**", "finding/**", "evidence/**"],
+  "phase_reads": false
+}

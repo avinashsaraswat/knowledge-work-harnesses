@@ -1,0 +1,5 @@
+{"id": "file-report", "desk": "filing-desk", "kind": "acceptance", "skill": "file-a-report",
+ "base": "fixture", "overlays": [], "start_files": {},
+ "new_job": ["--section", "Patterns", "--inbox", "Inbox/2026-10-12 Staffing ratios and rollout stalls in regional library systems.md", "--log", "_Log.md"],
+ "stage": {"skills": true, "agents": true, "rules": true, "hooks": ["filing-desk-session", "filing-desk-gate", "filing-desk-stop"]},
+ "prompt": "prompts/file-report.txt", "key": "key/file-report.json", "default_n": 10}

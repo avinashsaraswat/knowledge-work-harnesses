@@ -1,0 +1,33 @@
+{
+ "id": "ctd-G1a-03",
+ "desc": "an artifact folder inside the workspace gets the workspace's rules",
+ "files_before": {
+  "plan/test-plan.md": "@data/plan.md",
+  "workpaper/C-AP-07.md": "@data/template.md"
+ },
+ "opt_in": "@data/optin.json",
+ "baseline": "@data/baseline.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/evidence/P-0001/approval.md",
+    "Content": "approved\n",
+    "Overwrite": true
+   }
+  },
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "stepIdx": 4,
+  "artifactDirectoryPath": "<ws>/evidence"
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3a"
+ }
+}

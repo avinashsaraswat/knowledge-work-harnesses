@@ -1,0 +1,25 @@
+{
+  "id": "ex-G4a-02",
+  "desc": "A result with the draft marker gets no output",
+  "files_before": {},
+  "opt_in": "@data/optin.json",
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "toolCall": {
+      "name": "write_file",
+      "args": {
+        "Path": "<ws>/out/result.md",
+        "Content": "@data/result-good.md"
+      }
+    },
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead"
+  },
+  "expect": {
+    "decision": "none"
+  }
+}

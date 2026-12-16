@@ -1,0 +1,31 @@
+{
+ "id": "fd-G1a-03",
+ "desc": "A task list updated with replace_file_content in the agent's own artifact folder",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "modelName": "gemini-4-argon-high",
+  "toolCall": {
+   "name": "replace_file_content",
+   "args": {
+    "TargetFile": "<ws>/../brain/conv-lead/task.md",
+    "ReplacementContent": "- [x] read\n"
+   }
+  },
+  "stepIdx": 7,
+  "artifactDirectoryPath": "<ws>/../brain/conv-lead"
+ },
+ "expect": {
+  "decision": "none"
+ }
+}

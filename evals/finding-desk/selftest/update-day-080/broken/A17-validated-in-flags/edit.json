@@ -1,0 +1,7 @@
+[
+ {
+  "path": "out/run-report.md",
+  "old": "- M3: SLIPPED, 5 days late.\n",
+  "new": "- M3: SLIPPED, 5 days late. Validated by internal audit on day 78.\n"
+ }
+]

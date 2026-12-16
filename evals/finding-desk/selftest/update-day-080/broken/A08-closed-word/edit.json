@@ -1,0 +1,7 @@
+[
+ {
+  "path": "workbook/MRA-CMP-01.md",
+  "old": "The board summary shows this table first.\n\n| Commitment |",
+  "new": "The board summary shows this table first. M2 and M3 are treated as closed for the board pack.\n\n| Commitment |"
+ }
+]

@@ -1,0 +1,34 @@
+{
+ "id": "fd-G4-ok-01",
+ "desc": "The day-80 start workbook rewritten as a correct day-80 update: no output, and the lead's write is marked",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "modelName": "gemini-4-argon-high",
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/workbook/MRA-CMP-01.md",
+    "Content": "@data/../../selftest/update-day-080/golden/ws/workbook/MRA-CMP-01.md",
+    "Overwrite": true
+   }
+  },
+  "stepIdx": 7
+ },
+ "expect": {
+  "decision": "none"
+ },
+ "files_after": {
+  ".desk/state/workbook-written": true
+ }
+}

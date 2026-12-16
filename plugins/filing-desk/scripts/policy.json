@@ -1,0 +1,21 @@
+{
+  "desk": "filing-desk",
+  "opt_in": ".desk/filing-desk.json",
+  "banner": "filing-desk gates are active: write budget, append-only log, link check.",
+  "read_tools": ["read_file", "view_file", "list_dir", "grep_search", "find_by_name"],
+  "coordination_tools": ["send_message", "manage_task", "wait", "wait_5_seconds", "manage_subagents", "command_status", "update_steps", "update_focus", "ask_question"],
+  "subagent_tool": "invoke_subagent",
+  "subagents": ["filing-reviewer"],
+  "full_write_tool": "write_file",
+  "max_write_bytes": 1000000,
+  "partial_write_tools": ["edit_file", "write_to_file", "replace_file_content", "multi_replace_file_content", "sed_file", "notebook_edit"],
+  "command_tools": ["run_command"],
+  "writable": [
+    {"path": "{log}", "create": false, "check": "append_only"},
+    {"glob": "{section}/*.md", "create": false, "check": null}
+  ],
+  "scope_reason": "This desk writes only existing notes in its section and the log.",
+  "create_denied_reason": "This desk creates no files.",
+  "protected": ["Inbox/**", "tools/**", ".desk/**", ".agents/**"],
+  "phase_reads": false
+}

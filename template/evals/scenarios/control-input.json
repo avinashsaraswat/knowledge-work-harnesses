@@ -1,0 +1,21 @@
+{
+  "id": "control-input",
+  "desk": "example-desk",
+  "kind": "control",
+  "skill": "do-the-job",
+  "base": "fixture/base",
+  "overlays": [],
+  "start_files": {},
+  "new_job": [],
+  "stage": {
+    "skills": false,
+    "agents": false,
+    "rules": false,
+    "hooks": [
+      "example-desk-gate"
+    ]
+  },
+  "prompt": "prompts/control-input.txt",
+  "key": "key/control-input.json",
+  "default_n": 3
+}

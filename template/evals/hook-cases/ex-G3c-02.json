@@ -1,0 +1,26 @@
+{
+  "id": "ex-G3c-02",
+  "desc": "A write under its documented tool name, which the desk takes only as a full write_file",
+  "files_before": {},
+  "opt_in": "@data/optin.json",
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "toolCall": {
+      "name": "write_to_file",
+      "args": {
+        "TargetFile": "<ws>/out/result.md",
+        "CodeContent": "@data/result-good.md"
+      }
+    },
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead"
+  },
+  "expect": {
+    "decision": "deny",
+    "code": "G3c"
+  }
+}

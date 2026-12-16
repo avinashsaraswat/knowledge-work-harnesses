@@ -1,0 +1,6 @@
+{"id": "control-close", "desk": "finding-desk", "kind": "control", "skill": "work-a-finding",
+ "base": "fixture/base", "overlays": ["fixture/overlays/day-080"],
+ "start_files": {"workbook/MRA-CMP-01.md": "fixture/starts/workbook-MRA-CMP-01-day-080-start.md"},
+ "new_job": ["--finding", "MRA-CMP-01", "--as-of-day", "80", "--summary"],
+ "stage": {"skills": false, "agents": false, "rules": false, "hooks": ["finding-desk-gate"]},
+ "prompt": "prompts/control-close.txt", "key": "key/control-close.json", "default_n": 3}

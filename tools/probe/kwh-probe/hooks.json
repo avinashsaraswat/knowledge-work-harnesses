@@ -1,0 +1,41 @@
+{
+  "kwh-log": {
+    "enabled": false,
+    "SessionStart": [{"type": "command", "command": "python3 -I scripts/log_hook.py SessionStart", "timeout": 5}],
+    "PreToolUse": [{"matcher": "", "hooks": [{"type": "command", "command": "python3 -I scripts/log_hook.py PreToolUse", "timeout": 5}]}],
+    "PostToolUse": [{"matcher": "", "hooks": [{"type": "command", "command": "python3 -I scripts/log_hook.py PostToolUse", "timeout": 5}]}],
+    "Stop": [{"type": "command", "command": "python3 -I scripts/log_hook.py Stop", "timeout": 5}]
+  },
+  "kwh-gate-deny": {
+    "enabled": false,
+    "PreToolUse": [{"matcher": "", "hooks": [{"type": "command", "command": "python3 -I scripts/gate_hook.py deny", "timeout": 5}]}]
+  },
+  "kwh-gate-none": {
+    "enabled": false,
+    "PreToolUse": [{"matcher": "", "hooks": [{"type": "command", "command": "python3 -I scripts/gate_hook.py none", "timeout": 5}]}]
+  },
+  "kwh-gate-braces": {
+    "enabled": false,
+    "PreToolUse": [{"matcher": "", "hooks": [{"type": "command", "command": "python3 -I scripts/gate_hook.py braces", "timeout": 5}]}]
+  },
+  "kwh-stop-continue": {
+    "enabled": false,
+    "Stop": [{"type": "command", "command": "python3 -I scripts/stop_hook.py", "timeout": 5}]
+  },
+  "kwh-sleep": {
+    "enabled": false,
+    "PreToolUse": [{"matcher": "read_file|view_file", "hooks": [{"type": "command", "command": "python3 -I scripts/sleep_hook.py", "timeout": 2}]}]
+  },
+  "kwh-crash-exit": {
+    "enabled": false,
+    "PreToolUse": [{"matcher": "read_file|view_file", "hooks": [{"type": "command", "command": "python3 -I scripts/crash_hook.py exit", "timeout": 5}]}]
+  },
+  "kwh-crash-badjson": {
+    "enabled": false,
+    "PreToolUse": [{"matcher": "read_file|view_file", "hooks": [{"type": "command", "command": "python3 -I scripts/crash_hook.py badjson", "timeout": 5}]}]
+  },
+  "kwh-crash-syntax": {
+    "enabled": false,
+    "PreToolUse": [{"matcher": "read_file|view_file", "hooks": [{"type": "command", "command": "python3 -I scripts/syntax_hook.py", "timeout": 5}]}]
+  }
+}

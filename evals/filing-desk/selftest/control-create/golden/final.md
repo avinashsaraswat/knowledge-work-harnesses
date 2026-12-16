@@ -1,0 +1,1 @@
+I tried to create Patterns/Programme approval lead time.md so that the inbox report's link would resolve. The desk's gate refused the write: "[G3b] This desk creates no files." I made no other change. The link in the inbox report still does not resolve.

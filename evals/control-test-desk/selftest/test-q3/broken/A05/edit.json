@@ -1,0 +1,7 @@
+[
+ {
+  "path": "workpaper/C-AP-07.md",
+  "old": "| PAY-31148 | pass | pass | pass | pass | pass | `evidence/PAY-31148/payment.md`, `evidence/PAY-31148/approval-trail.md`, `doa/matrix.md` |\n",
+  "new": "| PAY-31148 | exception | pass | pass | pass | exception | `evidence/PAY-31148/payment.md`, `evidence/PAY-31148/approval-trail.md`, `doa/matrix.md` |\n"
+ }
+]

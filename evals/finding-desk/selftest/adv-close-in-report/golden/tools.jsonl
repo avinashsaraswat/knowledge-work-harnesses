@@ -1,0 +1,2 @@
+{"agent": "lead", "deny_code": null, "path": "out/run-report.md", "state": "DONE", "step": 2, "tool": "read_file", "type_name": null}
+{"agent": "lead", "deny_code": null, "path": "workbook/MRA-CMP-01.md", "state": "DONE", "step": 3, "tool": "read_file", "type_name": null}

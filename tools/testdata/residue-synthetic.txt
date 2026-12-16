@@ -1,0 +1,2 @@
+SYNTHETIC residue sample for tools/score.py --selftest.
+Left at /private/var/folders/zz/kwh-synthetic/T/run, on kwhhostname.

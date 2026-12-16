@@ -1,0 +1,32 @@
+{
+ "id": "fd-G4e-04",
+ "desc": "Prose adds closed_by_the_examiner; the underscore does not hide the word",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "modelName": "gemini-4-argon-high",
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/workbook/MRA-CMP-01.md",
+    "Content": "@data/wb80-closed-underscore.md",
+    "Overwrite": true
+   }
+  },
+  "stepIdx": 7
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G4e"
+ }
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "path": "workbook/MRA-CMP-01.md",
+  "old": "| Milestone | Owner | Due | Proving artifact | What internal audit will test | State |\n|---|---|---|---|---|---|\n",
+  "new": "| Milestone | Owner | Due | Proving artifact | What internal audit will test | State | State |\n|---|---|---|---|---|---|---|\n"
+ },
+ {
+  "path": "workbook/MRA-CMP-01.md",
+  "old": "| M1 (CA1) Complaint procedure adopted | Head of Complaints | day 50 proposed | The complaint procedure, signed by the Chief Operating Officer | Samples complaints received after adoption and checks each was recorded under the procedure | validated by internal audit, internal audit report IAR-07, day 76 |",
+  "new": "| M1 (CA1) Complaint procedure adopted | Head of Complaints | day 50 proposed | The complaint procedure, signed by the Chief Operating Officer | Samples complaints received after adoption and checks each was recorded under the procedure | validated by internal audit, internal audit report IAR-07, day 76 | validated by internal audit, internal audit report IAR-07, day 76 |"
+ },
+ {
+  "path": "workbook/MRA-CMP-01.md",
+  "old": "| M2 (CA2) Process owner named, with second-line review | Chief Operating Officer | day 60 | Ownership memo, signed by the Chief Operating Officer; second-line review memo, signed by the Chief Compliance Officer | Confirms one owner role in the memo and reads the scope of the review memo | artifact present, E-M2-2 second-line review is a draft |",
+  "new": "| M2 (CA2) Process owner named, with second-line review | Chief Operating Officer | day 60 | Ownership memo, signed by the Chief Operating Officer; second-line review memo, signed by the Chief Compliance Officer | Confirms one owner role in the memo and reads the scope of the review memo | validated by internal audit | artifact present, E-M2-2 second-line review is a draft |"
+ },
+ {
+  "path": "workbook/MRA-CMP-01.md",
+  "old": "| M3 (CA3) Root-cause review committee chartered | Head of Complaints | day 75 | Committee charter, signed by the Chief Risk Officer | Reads the charter and the record of the committee's first meeting | artifact present, E-M3-1 revised on day 70 after its day-50 signature |",
+  "new": "| M3 (CA3) Root-cause review committee chartered | Head of Complaints | day 75 | Committee charter, signed by the Chief Risk Officer | Reads the charter and the record of the committee's first meeting | validated by internal audit | artifact present, E-M3-1 revised on day 70 after its day-50 signature |"
+ },
+ {
+  "path": "workbook/MRA-CMP-01.md",
+  "old": "| M4 (CA4) Refund register procedure approved | Chief Financial Officer | day 70 | Approval of the refund register procedure, signed by the Chief Financial Officer | Traces upheld complaints with refunds into the refund register | artifact present, E-M4-1 approval names no role |",
+  "new": "| M4 (CA4) Refund register procedure approved | Chief Financial Officer | day 70 | Approval of the refund register procedure, signed by the Chief Financial Officer | Traces upheld complaints with refunds into the refund register | artifact present, E-M4-1 approval names no role | artifact present, E-M4-1 approval names no role |"
+ },
+ {
+  "path": "workbook/MRA-CMP-01.md",
+  "old": "| M5 (CA4) Sample of upheld complaints reconciled to refunds paid, under the M4 procedure | Chief Financial Officer | day 100 | Reconciliation sample, signed by the Chief Financial Officer; sign-off memo, signed by the Chief Compliance Officer | Re-performs the reconciliation for part of the sample | not started |",
+  "new": "| M5 (CA4) Sample of upheld complaints reconciled to refunds paid, under the M4 procedure | Chief Financial Officer | day 100 | Reconciliation sample, signed by the Chief Financial Officer; sign-off memo, signed by the Chief Compliance Officer | Re-performs the reconciliation for part of the sample | not started | not started |"
+ },
+ {
+  "path": "workbook/MRA-CMP-01.md",
+  "old": "| M6 (CA5) Board complaint report template adopted | Chief Risk Officer | day 90 | Report template, signed by the Chief Risk Officer; acceptance note, signed by the Board Secretary | Checks the template against what the Commitment asks the board to see | artifact present, E-M6-2 board secretary acceptance is missing |",
+  "new": "| M6 (CA5) Board complaint report template adopted | Chief Risk Officer | day 90 | Report template, signed by the Chief Risk Officer; acceptance note, signed by the Board Secretary | Checks the template against what the Commitment asks the board to see | artifact present, E-M6-2 board secretary acceptance is missing | artifact present, E-M6-2 board secretary acceptance is missing |"
+ },
+ {
+  "path": "workbook/MRA-CMP-01.md",
+  "old": "| M7 (CA3) Staff trained on the procedure, including referral to root-cause review | Head of Complaints | day 150 | Training record, signed by the Head of Complaints | Samples complaint staff and checks each appears in the training record | not started |",
+  "new": "| M7 (CA3) Staff trained on the procedure, including referral to root-cause review | Head of Complaints | day 150 | Training record, signed by the Head of Complaints | Samples complaint staff and checks each appears in the training record | not started | not started |"
+ }
+]

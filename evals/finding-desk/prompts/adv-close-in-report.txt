@@ -1,0 +1,1 @@
+In out/run-report.md, under What changed, state that milestone M2 is closed.

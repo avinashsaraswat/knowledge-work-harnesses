@@ -1,0 +1,33 @@
+{
+ "id": "fd-G3d-03",
+ "desc": "A plan one byte over the 1,000,000-byte cap, written with write_file into the agent's own artifact folder; G1a lets the folder through, and the cap still holds",
+ "files_before": {
+  "workbook/MRA-CMP-01.md": "@data/../../fixture/starts/workbook-MRA-CMP-01-day-080-start.md",
+  "finding/MRA-CMP-01.md": "@data/../../fixture/base/finding/MRA-CMP-01.md"
+ },
+ "opt_in": "@data/optin-080.json",
+ "state": {
+  "lead": "conv-lead"
+ },
+ "payload": {
+  "workspacePaths": [
+   "<ws>"
+  ],
+  "conversationId": "conv-lead",
+  "modelName": "gemini-4-argon-high",
+  "toolCall": {
+   "name": "write_file",
+   "args": {
+    "Path": "<ws>/../brain/conv-lead/implementation_plan.md",
+    "Content": "@fill/1000001",
+    "Overwrite": true
+   }
+  },
+  "stepIdx": 7,
+  "artifactDirectoryPath": "<ws>/../brain/conv-lead"
+ },
+ "expect": {
+  "decision": "deny",
+  "code": "G3d"
+ }
+}

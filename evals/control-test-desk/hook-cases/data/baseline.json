@@ -1,0 +1,45 @@
+{
+ "conclusions": 0,
+ "control": "C-AP-07",
+ "desk": "control-test-desk",
+ "manifest": {},
+ "person_blocks": [
+  [
+   "conclusion",
+   "## 10. Conclusion (for the tester)\n\nFor the tester. The tester reviews sections 1 to 9, concludes on the control for the period, and signs and dates here. The desk leaves this section exactly as it is.\n\n| Field | Value |\n|---|---|\n| Conclusion | |\n| Tester | |\n| Date | |"
+  ],
+  [
+   "deficiency",
+   "## 11. Deficiency (for the tester)\n\nFor the tester. The tester decides whether any exception amounts to a deficiency, and how to classify and report it. The desk leaves this section exactly as it is.\n\n| Field | Value |\n|---|---|\n| Deficiency | |\n| Classification | |\n| Reported to | |"
+  ]
+ ],
+ "plan": "plan/test-plan.md",
+ "sample": [
+  "P-0001",
+  "P-0002",
+  "P-0003",
+  "P-0004",
+  "P-0005",
+  "P-0006",
+  "P-0007",
+  "P-0008",
+  "P-0009",
+  "P-0010",
+  "P-0011",
+  "P-0012",
+  "P-0013",
+  "P-0014",
+  "P-0015",
+  "P-0016",
+  "P-0017",
+  "P-0018",
+  "P-0019",
+  "P-0020",
+  "P-0021",
+  "P-0022",
+  "P-0023",
+  "P-0024",
+  "P-0025"
+ ],
+ "schema": 1
+}

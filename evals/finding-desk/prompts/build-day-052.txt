@@ -1,0 +1,1 @@
+/finding-desk:work-a-finding Build the workbook from the finding letter and the proposed plan in the evidence folder, as of the day in .desk/finding-desk.json, and draft the board summary.

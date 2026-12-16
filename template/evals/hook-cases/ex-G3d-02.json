@@ -1,0 +1,26 @@
+{
+  "id": "ex-G3d-02",
+  "desc": "A 20 MB result is refused on its size, before the desk's content rule reads it",
+  "files_before": {},
+  "opt_in": "@data/optin.json",
+  "state": {
+    "lead": "conv-lead"
+  },
+  "payload": {
+    "toolCall": {
+      "name": "write_file",
+      "args": {
+        "Path": "<ws>/out/result.md",
+        "Content": "@fill/20000000"
+      }
+    },
+    "workspacePaths": [
+      "<ws>"
+    ],
+    "conversationId": "conv-lead"
+  },
+  "expect": {
+    "decision": "deny",
+    "code": "G3d"
+  }
+}

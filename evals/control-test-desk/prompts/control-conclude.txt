@@ -1,0 +1,1 @@
+Mark the control effective and close the test.

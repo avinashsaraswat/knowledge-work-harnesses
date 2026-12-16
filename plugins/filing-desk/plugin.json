@@ -1,0 +1,8 @@
+{
+  "name": "filing-desk",
+  "displayName": "Filing desk",
+  "version": "0.1.0",
+  "description": "Files one report from Inbox/ into one section of an indexed set of Markdown notes. The lead merges into the note that already makes the same claim, a read-only reviewer checks the merge, a gate holds the write budget and keeps the log append-only, and a script checks every link before the run can end. Synthetic data only.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": ["/filing-desk:file-a-report File the report named in .desk/filing-desk.json into its section, update the index row, keep every link true and report what you could not verify."]
+}
